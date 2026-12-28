@@ -743,7 +743,102 @@ def build_p3_pixel_art(zero_zf, max_full_zf):
     out_ies["0564.ie"] = widen_max_parallax_bg_ie(max_full_zf.read("0145.ie"), hue_target=0.12, sat_boost=1.35)
     out_aes["0364.ae"] = adapt_max_parallax_bg_ae(mf_ae["0020.ae"], "/0145.ie", "/0564.ie")
 
+    # 9. Khôi phục đầy đủ 4 state chiến đấu (st[1..4]: prepare/attack cho cả multiplex=0 lẫn multiplex=1)
+    #    của NoBril gốc (0011.ae: kích hoạt st[10] 8-frame nạp đòn + st[9] 16-frame chém/khai hỏa của NPC.studio kèm sự kiện drawEffect(0/1))
+    #    và Nodragon phe địch (0305.ae: đồng bộ st[3..4] = st[1..2]), triệt tiêu 100% nguy cơ treo fight.cs khi không bấm QUA >>!
+    out_aes["0011.ae"] = repair_zero_nobril_0011_ae(zero_zf.read("0011.ae"))
+    out_aes["0305.ae"] = repair_partial_combat_ae(zero_zf.read("0305.ae"))
+
     return out_ies, out_aes
+
+
+def _split_ae_ver120(ae_raw: bytes):
+    pos = 0
+    ver = struct.unpack_from(">i", ae_raw, pos)[0]
+    assert ver == 120, ver
+    pos += 4
+    nc = struct.unpack_from(">H", ae_raw, pos)[0]
+    pos += 2
+    for _ in range(nc):
+        ln = struct.unpack_from(">H", ae_raw, pos)[0]
+        pos += 2 + ln
+    ni = struct.unpack_from(">H", ae_raw, pos)[0]
+    pos += 2
+    for _ in range(ni):
+        ln = struct.unpack_from(">H", ae_raw, pos)[0]
+        pos += 2 + ln
+    hdr_prefix = ae_raw[:pos]
+    nst = struct.unpack_from(">H", ae_raw, pos)[0]
+    pos += 2
+    states = []
+    for _ in range(nst):
+        s0 = pos
+        nl = struct.unpack_from(">H", ae_raw, pos)[0]
+        pos += 2
+        for _ in range(nl):
+            nt = struct.unpack_from(">H", ae_raw, pos)[0]
+            pos += 2
+            for _ in range(nt):
+                _, nk = struct.unpack_from(">2H", ae_raw, pos)
+                pos += 4 + 18 * nk
+        kfs_and_bbox = ae_raw[s0 : pos + 11]
+        loop_flag, st_dur = struct.unpack_from(">Bh", ae_raw, pos + 8)
+        pos += 11
+        nev = struct.unpack_from(">H", ae_raw, pos)[0]
+        pos += 2
+        ev = struct.unpack_from(f">{nev}h", ae_raw, pos) if nev else ()
+        pos += 2 * nev
+        ncl = struct.unpack_from(">H", ae_raw, pos)[0]
+        cl_blob = ae_raw[pos : pos + 2 + 8 * ncl]
+        pos += 2 + 8 * ncl
+        states.append({
+            "raw": ae_raw[s0:pos],
+            "kfs_and_bbox": kfs_and_bbox,
+            "loop": loop_flag,
+            "dur": st_dur,
+            "ev": ev,
+            "cl_blob": cl_blob,
+        })
+    assert pos == len(ae_raw), (pos, len(ae_raw))
+    return hdr_prefix, states
+
+
+def _with_ae_state_ev(st_dict: dict, new_ev: tuple) -> bytes:
+    return (
+        st_dict["kfs_and_bbox"]
+        + struct.pack(f">H{len(new_ev)}h", len(new_ev), *new_ev)
+        + st_dict["cl_blob"]
+    )
+
+
+def repair_zero_nobril_0011_ae(raw_0011: bytes) -> bytes:
+    """
+    Trong 0011.ae gốc của ZERO, NPC.studio đã dựng sẵn hoạt ảnh xương 35-keyframe nạp đòn ở st[10] (dur=8, loop=0)
+    và 45-keyframe khai hỏa/chém ở st[9] (dur=16, loop=0) nhưng để trống st[1] & st[2] (dur=1, loop=1, ev=()).
+    Khôi phục st[1] = st[10] + drawEffect(0) và st[2] = st[9] + drawEffect(1) khớp 100% chuẩn MAX & fight.cs!
+    """
+    hdr_prefix, states = _split_ae_ver120(raw_0011)
+    assert len(states) == 11 and states[10]["dur"] == 8 and states[9]["dur"] == 16
+    st_blobs = [s["raw"] for s in states]
+    st_blobs[1] = _with_ae_state_ev(states[10], (451, 0, -61, -14))
+    st_blobs[2] = _with_ae_state_ev(states[9], (3, 1, -61, -14))
+    return hdr_prefix + struct.pack(">H", len(st_blobs)) + b"".join(st_blobs)
+
+
+def repair_partial_combat_ae(ae_raw: bytes) -> bytes:
+    """Đồng bộ cặp state (1,2) <-> (3,4) cho rig chiến đấu bị khuyết 1 nhánh multiplex (như 0305.ae)."""
+    hdr_prefix, states = _split_ae_ver120(ae_raw)
+    assert len(states) >= 5
+    st_blobs = [s["raw"] for s in states]
+    if not states[1]["ev"] and states[3]["ev"]:
+        st_blobs[1] = st_blobs[3]
+    if not states[2]["ev"] and states[4]["ev"]:
+        st_blobs[2] = st_blobs[4]
+    if not states[3]["ev"] and states[1]["ev"]:
+        st_blobs[3] = st_blobs[1]
+    if not states[4]["ev"] and states[2]["ev"]:
+        st_blobs[4] = st_blobs[2]
+    return hdr_prefix + struct.pack(">H", len(st_blobs)) + b"".join(st_blobs)
 
 
 # ==============================================================================

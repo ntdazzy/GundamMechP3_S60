@@ -48,6 +48,8 @@ public final class d implements Runnable {
     private static Player bgmPlayer;
     private static String bgmName;
     private static int bgmLoop;
+    private static final Hashtable bgmPlayers = new Hashtable();
+    private static final Vector bgmKeys = new Vector();
 
     private static final Hashtable sePlayers = new Hashtable();
     private static final Vector seKeys = new Vector();
@@ -160,7 +162,7 @@ public final class d implements Runnable {
             if (ctrl != null) {
                 ((VolumeControl) ctrl).setLevel(scaled);
             }
-        } catch (Exception ex) {
+        } catch (Throwable ex) {
         }
     }
 
@@ -213,27 +215,53 @@ public final class d implements Runnable {
             }
             bgmName = name;
             bgmLoop = loop;
-            if (masterVol <= 0) {
-                return;
-            }
             if (bgmPlayer != null) {
                 try {
-                    bgmPlayer.close();
-                } catch (Exception e0) {
+                    if (bgmPlayer.getState() == Player.STARTED) {
+                        bgmPlayer.stop();
+                    }
+                } catch (Throwable e0) {
                 }
                 bgmPlayer = null;
             }
-            byte[] raw = readAllBytes(name);
-            if (raw == null) {
+            if (masterVol <= 0) {
                 return;
             }
-            Player p = Manager.createPlayer(new ByteArrayInputStream(raw), guessMime(name));
-            p.realize();
+            Player p = (Player) bgmPlayers.get(name);
+            if (p == null) {
+                byte[] raw = readAllBytes(name);
+                if (raw == null) {
+                    return;
+                }
+                if (bgmKeys.size() >= 6) {
+                    String oldest = (String) bgmKeys.elementAt(0);
+                    bgmKeys.removeElementAt(0);
+                    Player oldBgm = (Player) bgmPlayers.remove(oldest);
+                    if (oldBgm != null) {
+                        try {
+                            oldBgm.close();
+                        } catch (Throwable ec) {
+                        }
+                    }
+                }
+                p = Manager.createPlayer(new ByteArrayInputStream(raw), guessMime(name));
+                p.realize();
+                bgmPlayers.put(name, p);
+                bgmKeys.addElement(name);
+            } else {
+                try {
+                    if (p.getState() == Player.STARTED) {
+                        p.stop();
+                    }
+                    p.setMediaTime(0L);
+                } catch (Throwable er) {
+                }
+            }
             applyVol(p, masterVol, true);
             p.setLoopCount(loop);
             p.start();
             bgmPlayer = p;
-        } catch (Exception ex) {
+        } catch (Throwable ex) {
             bgmName = null;
         }
     }
@@ -289,7 +317,7 @@ public final class d implements Runnable {
             }
             lastSePlayer = p;
             p.start();
-        } catch (Exception ex) {
+        } catch (Throwable ex) {
         }
     }
 
@@ -323,8 +351,11 @@ public final class d implements Runnable {
                         break;
                     case CMD_CLOSE_BGM:
                         if (bgmPlayer != null) {
-                            bgmPlayer.close();
+                            if (bgmPlayer.getState() == Player.STARTED) {
+                                bgmPlayer.stop();
+                            }
                             bgmPlayer = null;
+                            bgmName = null;
                         }
                         break;
                     case CMD_PLAY_SE:

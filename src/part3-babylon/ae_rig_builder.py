@@ -187,14 +187,17 @@ def build_sd_token_4frame_ie(sprite_rgba: Image.Image) -> bytes:
     sheet.save(buf, format="PNG", optimize=True)
     png_raw = buf.getvalue()
 
-    # Header 4 frames / 4 states / 4 parts giống hệt 0047.ie của ZERO (ver=100, flg=0)!
+    # Header 4 frames / 4 states / 4 parts khớp 1:1 với 0047.ie & khung neo 0009.ae (dx=-11, dy=-26)!
+    # Tuyệt đối KHÔNG trừ thêm (-w//2, -h+3) ở đây để tránh lệch kép (-12, -24) khỏi thanh máu (y-31), bóng chân (/0012.ie) và tâm ngắm đỏ (/0074.ae)!
     hdr = bytearray(struct.pack(">iiiB3H", 100, w_cell * 4, h_cell, 0, 4, 4, 4))
     for i in range(4):
         hdr.extend(struct.pack(">4h", i * w_cell, 0, w_cell, h_cell))
     for i in range(4):
-        hdr.extend(struct.pack(">6h", i * 4, -(w_cell // 2), -h_cell + 3, w_cell, h_cell, 1))
+        oy_tok = -1 if i == 0 else 0
+        hdr.extend(struct.pack(">6h", i * 4, -1, oy_tok, w_cell, h_cell, 1))
     for i in range(4):
-        hdr.extend(struct.pack(">4h", i, -(w_cell // 2), -h_cell + 3, 0))
+        oy_tok = -1 if i == 0 else 0
+        hdr.extend(struct.pack(">4h", i, -1, oy_tok, 0))
 
     plen = len(png_raw)
     k = str(plen).encode("ascii")

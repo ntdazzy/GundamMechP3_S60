@@ -67,9 +67,9 @@ OUT_DIR = ROOT / "dist" / "part3-babylon"
 OUT_JAR = OUT_DIR / "PHAN3-E72.jar"
 
 PROTECTED_SHA256 = {
-    SRC_MAX_V3: "bfd4cb6a0d32664f2a141fefd88d5453f63f5afee3520e75a055ac2b7b00bad2",
+    SRC_MAX_V3: "6acdafa2cb490ea2dcd70de8a8a418ff3dd1545fbb6d994a01264de64ad53eb4",
     SRC_ZERO_V3: "7ab4159ba35f90ab57fbe77dc9e4376b5719d5803cdd90da0d9fbb212e9403b7",
-    SRC_MAX_FULL: "d2043adb64817a9926a3e188fd9d618f881c6de51fcd5a320e9f07f7fff0c4c3",
+    SRC_MAX_FULL: "6f4eb4472758c97a7eb8bbe9a0202b997ac7d512984be8c492eda9a83739122d",
 }
 
 
@@ -2657,6 +2657,88 @@ def verify_phan3_jar(jar_path: Path) -> dict:
             for m in re.finditer(rb"/([0-9]{4}\.(?:ie|ae))", araw):
                 dep = m.group(1).decode("ascii")
                 assert dep in names, f"{aname} thiếu phụ thuộc /{dep}!"
+
+        # Kiểm chứng 100% hoạt ảnh chiến đấu (fight.cs::drawAttackMovie_0 / drawEffect_1 / drawBeatMovie_0)
+        # cho MỌI Chiến Giáp phe ta (0003.te + 7 Skin Gundam VIP), phe địch (0002.te) và 100% đòn đánh vũ khí (0004.te)!
+        def _parse_ae_meta(aname_chk: str):
+            rb = zf.read(aname_chk)
+            p = 4
+            nc = struct.unpack_from(">H", rb, p)[0]; p += 2
+            for _ in range(nc):
+                ln = struct.unpack_from(">H", rb, p)[0]; p += 2 + ln
+            ni = struct.unpack_from(">H", rb, p)[0]; p += 2
+            for _ in range(ni):
+                ln = struct.unpack_from(">H", rb, p)[0]; p += 2 + ln
+            nst = struct.unpack_from(">H", rb, p)[0]; p += 2
+            sts = []
+            for _ in range(nst):
+                nl = struct.unpack_from(">H", rb, p)[0]; p += 2
+                for _ in range(nl):
+                    nt = struct.unpack_from(">H", rb, p)[0]; p += 2
+                    for _ in range(nt):
+                        _, nk = struct.unpack_from(">2H", rb, p); p += 4 + 18 * nk
+                lf, sd = struct.unpack_from(">Bh", rb, p + 8); p += 11
+                nev = struct.unpack_from(">H", rb, p)[0]; p += 2
+                ev = struct.unpack_from(f">{nev}h", rb, p) if nev else (); p += 2 * nev
+                ncl = struct.unpack_from(">H", rb, p)[0]; p += 2 + 8 * ncl
+                sts.append((lf, sd, ev))
+            assert p == len(rb), f"{aname_chk} lệch kích thước ({p} != {len(rb)})"
+            return sts
+
+        combat_mech_aes = set()
+        for tid_m in (2, 3):
+            for rid_m, sub_m in te_rows[tid_m].items():
+                combat_mech_aes.add(f"{sub_m[1][0][1]:04d}.ae")
+        for sk_m in GUNDAM_SKINS_2026:
+            combat_mech_aes.add(sk_m["rig_ae"])
+        for an_m in sorted(combat_mech_aes):
+            assert an_m in names, f"Thiếu rig chiến đấu {an_m}!"
+            sts_m = _parse_ae_meta(an_m)
+            assert len(sts_m) >= 5, f"{an_m} chỉ có {len(sts_m)} states (<5)!"
+            for st_i, exp_arg in ((1, 0), (2, 1), (3, 0), (4, 1)):
+                _, sd_m, ev_m = sts_m[st_i]
+                assert len(ev_m) >= 4 and (ev_m[0] & 0x3F) == 3 and ev_m[1] == exp_arg and (ev_m[0] >> 6) < max(1, sd_m), (
+                    f"{an_m} st[{st_i}] thiếu sự kiện drawEffect({exp_arg}): dur={sd_m}, ev={ev_m}"
+                )
+
+        # Kiểm định 100% token SD chiến thuật (.ie gắn vào 0009.ae dx=-11, dy=-26) khớp khít thanh máu (y-31), bóng chân (/0012.ie) và tâm ngắm mục tiêu (/0074.ae)!
+        tactical_tok_ies = set()
+        for tid_t in (2, 3):
+            for rid_t, sub_t in te_rows[tid_t].items():
+                tactical_tok_ies.add(f"{sub_t[1][0][0]:04d}.ie")
+        for sk_t in GUNDAM_SKINS_2026:
+            tactical_tok_ies.add(sk_t["tok_ie"])
+        for tok_nm in sorted(tactical_tok_ies):
+            assert tok_nm in names, f"Thiếu token SD chiến thuật {tok_nm}!"
+            tb = zf.read(tok_nm)
+            t_ver, _, _, _, t_nf, t_na, t_np = struct.unpack_from(">iiiB3H", tb, 0)
+            assert t_ver == 100 and t_na >= 4 and t_np >= 4, f"{tok_nm} sai cấu trúc 4-state SD token!"
+            for s_idx in range(4):
+                _, s_ox, s_oy, _, _, _ = struct.unpack_from(">6h", tb, 19 + 8 * t_nf + 12 * s_idx)
+                _, p_ox, p_oy, _ = struct.unpack_from(">4h", tb, 19 + 8 * t_nf + 12 * t_na + 8 * s_idx)
+                assert -8 <= s_ox <= 2 and -5 <= s_oy <= 2 and -8 <= p_ox <= 2 and -5 <= p_oy <= 2, (
+                    f"{tok_nm} state/part[{s_idx}] lệch tâm neo 0009.ae (st=({s_ox},{s_oy}), pt=({p_ox},{p_oy})) gây lệch tâm ngắm & thanh máu!"
+                )
+
+        for rid_w, sub_w in te_rows[4].items():
+            for sl_w in range(2, len(sub_w)):
+                if not sub_w[sl_w]:
+                    continue
+                atk_w = sub_w[sl_w][0]
+                fx_w = atk_w[1]
+                if fx_w == 0:
+                    assert atk_w[4] == 0, f"0004.te[{rid_w}] slot {sl_w-2} có Công>0 nhưng fx=0!"
+                    continue
+                fx_nm = f"{fx_w:04d}.ae"
+                assert fx_nm in names, f"0004.te[{rid_w}] thiếu /{fx_nm}!"
+                fsts = _parse_ae_meta(fx_nm)
+                is_sp = atk_w[2] != 0
+                is_mp = (atk_w[7] if len(atk_w) == 8 else atk_w[6]) != 0
+                req_nonloop = ([0] if is_sp else ([4, 5] if is_mp else [0, 1])) + ([1, 2] if is_sp else [2, 3])
+                for r_st in req_nonloop:
+                    assert r_st < len(fsts) and fsts[r_st][0] == 0, (
+                        f"0004.te[{rid_w}] /{fx_nm} st[{r_st}] thiếu hoặc loop=1 gây treo fight.cs!"
+                    )
 
         se_files = sorted(n for n in names if n.endswith(".se"))
         for sname in se_files:

@@ -220,6 +220,15 @@ def build_new_pixel_art_assets(max_zf: zipfile.ZipFile, zero_zf: zipfile.ZipFile
 
     # 2. Chiến Giáp thứ 4 của Cha Jack: Hồng Ưng Lam Hạch
     #    - Rig chính 7-state 0270.ae từ 0115.ae (rig Hồng Ưng chiến đấu gốc + state 5 & 6 đứng yên mới tinh không khói!)
+    #    - Vá đồng bộ 0011.ae (bổ sung st[3]=st[1] cho kỹ năng địa đồ L của NoBril) & 0115.ae (bổ sung st[1..2]=st[3..4]) để 0 bao giờ treo fight.cs!
+    new_bin_aes["0011.ae"] = permute_ae_states(
+        ae_entries["0011.ae"],
+        [0, 1, 2, 1, 4] + list(range(5, 17)),
+    )
+    new_bin_aes["0115.ae"] = permute_ae_states(
+        ae_entries["0115.ae"],
+        [0, 3, 4, 3, 4],
+    )
     #    - Bổ sung chữ Pixel Art 'HồngƯng' (frame 4) vào 0300.ie cho Menu chính / Thuộc tính / Trang bị!
     new_jar_ies["0300.ie"] = build_5frame_0300_ie(max_zf.read("0300.ie"))
     new_jar_ies["0460.ie"] = recolor_ie_png(max_zf.read("0286.ie"), palette_blue_core)

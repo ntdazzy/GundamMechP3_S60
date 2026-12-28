@@ -37,7 +37,12 @@ from mf_codecs import (
 )
 from symbolic_patcher import SymbolicPatcher, JUMP_OPS
 from v3_remaster_core import build_widescreen_remaster
-from max_text import build_max_u_class, patch_max_cq_class
+from max_text import (
+    build_max_u_class,
+    patch_max_cq_class,
+    patch_max_mran_b_class,
+    patch_max_javm_system_class,
+)
 from assets_and_data import build_new_pixel_art_assets, expand_all_te_tables
 from linton_campaign import build_linton_maps_and_scripts, FLG_LINTON_STD_MODE
 
@@ -50,9 +55,9 @@ SRC_ZERO_V3 = ROOT / "dist" / "part1-zero" / "ZERO-E72.jar"
 OUT_JAR = OUT_DIR / "MAX-FULL-E72.jar"
 
 EXPECTED_SHA256 = {
-    "MAX-E72.jar": "bfd4cb6a0d32664f2a141fefd88d5453f63f5afee3520e75a055ac2b7b00bad2",
+    "MAX-E72.jar": "6acdafa2cb490ea2dcd70de8a8a418ff3dd1545fbb6d994a01264de64ad53eb4",
     "ZERO-E72.jar": "7ab4159ba35f90ab57fbe77dc9e4376b5719d5803cdd90da0d9fbb212e9403b7",
-    "MAX-FULL-E72.jar": "d2043adb64817a9926a3e188fd9d618f881c6de51fcd5a320e9f07f7fff0c4c3",
+    "MAX-FULL-E72.jar": "6f4eb4472758c97a7eb8bbe9a0202b997ac7d512984be8c492eda9a83739122d",
 }
 
 
@@ -61,6 +66,8 @@ def build_max_base_e72() -> dict:
         return {
             "U.class": build_max_u_class(),
             "cq.class": patch_max_cq_class(zf.read("cq.class")),
+            "MrAn/b.class": patch_max_mran_b_class(zf.read("MrAn/b.class")),
+            "javm/lang/system.class": patch_max_javm_system_class(zf.read("javm/lang/system.class")),
         }
 
     return build_widescreen_remaster(

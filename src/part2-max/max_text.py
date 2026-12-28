@@ -488,3 +488,52 @@ def patch_max_cq_class(raw):
     out = serialize_class(cls)
     verify_cldc11_class(out, 'cq')
     return out
+
+
+def patch_max_mran_b_class(raw):
+    """
+    Sửa lỗi StringIndexOutOfBoundsException (begin 78, end 64) trong MrAn/b.class (Threak.java) từ bản mod gốc:
+    Đặt sẵn haveData = true (iconst_1) cùng accType = 0, imin = 10L, ipara = 10L ngay trong <clinit>
+    để giữ nguyên 100% nhịp khung hình 10ms mà không đọc /TungND lỗi định dạng hay bắn Exception ra stderr.
+    """
+    cls = parse_class(raw)
+    cls['major'] = 47
+    cls['minor'] = 0
+    cp = cls['cp']
+    code_idx = cp_utf8(cp, 'Code')
+    done = False
+    for m in cls['methods']:
+        if (cp[m[1]][1], cp[m[2]][1]) == ('<clinit>', '()V'):
+            for attr in m[3]:
+                if cp[attr[0]][1] == 'Code':
+                    cdata = bytearray(attr[1])
+                    code_len = struct.unpack('>I', cdata[4:8])[0]
+                    assert code_len == 21 and cdata[8] == 0x03, (code_len, cdata[8])
+                    cdata[8] = 0x04  # iconst_0 -> iconst_1 (haveData = true)
+                    attr[1] = bytes(cdata)
+                    done = True
+    assert done
+    out = serialize_class(cls)
+    verify_cldc11_class(out, 'MrAn/b')
+    return out
+
+
+def patch_max_javm_system_class(raw):
+    """
+    Tối ưu hiệu năng phần cứng Nokia E72 cho Phần 2 (MAX):
+    Triệt tiêu lệnh ép System.gc() liên tục (~6 lần/giây qua javm/lang/system.gc()) gây khựng khung hình.
+    """
+    cls = parse_class(raw)
+    cls['major'] = 47
+    cls['minor'] = 0
+    cp = cls['cp']
+    code_idx = cp_utf8(cp, 'Code')
+    done = False
+    for m in cls['methods']:
+        if (cp[m[1]][1], cp[m[2]][1]) == ('gc', '()V'):
+            m[3] = [[code_idx, build_code_attr(0, 0, bytes([0xB1]), 0, b'', [])]]
+            done = True
+    assert done
+    out = serialize_class(cls)
+    verify_cldc11_class(out, 'javm/lang/system')
+    return out

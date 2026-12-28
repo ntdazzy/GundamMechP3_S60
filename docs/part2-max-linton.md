@@ -6,10 +6,10 @@ Bản mở rộng **Kiểu 1 — `MAX Mở Rộng Full` ("Quyết Chiến Tinh H
 
 | Hạng mục | Thông số kỹ thuật |
 |---|---|
-| **JAR nền tảng** | `dist/part2-max/MAX-E72.jar` (`SHA-256: bfd4cb6a0d32664f2a141fefd88d5453f63f5afee3520e75a055ac2b7b00bad2`) |
+| **JAR nền tảng** | `dist/part2-max/MAX-E72.jar` (`1,847,968` byte · `SHA-256: 6acdafa2cb490ea2dcd70de8a8a418ff3dd1545fbb6d994a01264de64ad53eb4`) |
 | **Nguồn Pixel Art liên thông** | `dist/part1-zero/ZERO-E72.jar` (`SHA-256: 7ab4159ba35f90ab57fbe77dc9e4376b5719d5803cdd90da0d9fbb212e9403b7`) |
-| **JAR bàn giao mới** | `dist/part2-max/MAX-FULL-E72.jar` (`1,955,621` byte) |
-| **SHA-256 bản bàn giao** | `d2043adb64817a9926a3e188fd9d618f881c6de51fcd5a320e9f07f7fff0c4c3` |
+| **JAR bàn giao mới** | `dist/part2-max/MAX-FULL-E72.jar` (`1,955,630` byte) |
+| **SHA-256 bản bàn giao** | `6f4eb4472758c97a7eb8bbe9a0202b997ac7d512984be8c492eda9a83739122d` |
 | **Quy mô gói nhị phân** | `272` mục `ae.bin` · `10` bảng `te.bin` · `164` bản đồ `se.bin` · `186` kịch bản `cs.bin` (mọi mục `< 32,767` byte chuẩn signed-short) |
 | **Phong cách đồ họa** | **100% Pixel Art gốc `1:1` của `ZERO` + `MAX` (NPC.studio)** — không pha ảnh ngoài, không kéo giãn |
 | **Thanh toán SMS** | Khóa cứng miễn phí `0` đồng (`cq.class` + `story.cs::cmdPayment_3`), không bao giờ gửi tin nhắn thật trên SIM |
@@ -73,7 +73,6 @@ Bản mở rộng **Kiểu 1 — `MAX Mở Rộng Full` ("Quyết Chiến Tinh H
   - Đã chụp và kiểm tra trực quan bộ **`16` ảnh thực tế `320×240`** lưu tại `docs/max-full/anh/01..16.png`: bảng chọn 3 chế độ, chuyển tiếp Chương 6 → Chương 7 giữ nguyên `45.000` HP, chế độ Chuẩn RPG, chân dung `Đô đốc Enoch` & `Tư lệnh Linton` từ `ZERO`, cuộn 4 thẻ Chiến Giáp (`HồngƯng LV. 22`), Thuộc tính & Trang bị `Hồng Ưng Lam Hạch`, bảng 5 Tinh Thần 3 cột trượt, 5 nút Tinh Thần căn giữa trong trận, Xưởng Cường Hóa 4 máy, Lò Rèn Cổ Vật Ars Tila, cảnh cứu Hồng Ưng Hiệu tại Vulcan, Thánh Điện Cơ Thần Odin và Hồi kết 4 Chiến Giáp trên Đồi Tưởng Niệm.
 - **Lệnh dựng lại trọn gói từ mã nguồn:**
   ```powershell
-  python "c:\Users\NTD\Desktop\Gundam_Remake\tools\max-full\build_max_full.py"
-  python "c:\Users\NTD\Desktop\Gundam_Remake\tools\max-full\export_gallery_max_full.py"
-  powershell -ExecutionPolicy Bypass -File "c:\Users\NTD\Desktop\Gundam_Remake\tools\max-full\push_max_full_e72.ps1"
+  python -B src\part2-max\build_part2.py
+  powershell -ExecutionPolicy Bypass -File src\part2-max\push_e72.ps1
   ```

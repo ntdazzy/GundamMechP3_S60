@@ -14,9 +14,9 @@ ROOT = Path(__file__).resolve().parent
 
 EXPECTED_FINAL_JARS = [
     ("Part 1 - ZERO", ROOT / "dist/part1-zero/ZERO-E72.jar", "7ab4159ba35f90ab57fbe77dc9e4376b5719d5803cdd90da0d9fbb212e9403b7"),
-    ("Part 2 - MAX Base", ROOT / "dist/part2-max/MAX-E72.jar", "bfd4cb6a0d32664f2a141fefd88d5453f63f5afee3520e75a055ac2b7b00bad2"),
-    ("Part 2 - MAX Linton", ROOT / "dist/part2-max/MAX-FULL-E72.jar", "d2043adb64817a9926a3e188fd9d618f881c6de51fcd5a320e9f07f7fff0c4c3"),
-    ("Part 3 - Babylon 2026", ROOT / "dist/part3-babylon/PHAN3-E72.jar", "8dbe9af531e49580b1131f3a383d4129c09cd9203412ac96fe23a2d66c3b3013"),
+    ("Part 2 - MAX Base", ROOT / "dist/part2-max/MAX-E72.jar", "6acdafa2cb490ea2dcd70de8a8a418ff3dd1545fbb6d994a01264de64ad53eb4"),
+    ("Part 2 - MAX Linton", ROOT / "dist/part2-max/MAX-FULL-E72.jar", "6f4eb4472758c97a7eb8bbe9a0202b997ac7d512984be8c492eda9a83739122d"),
+    ("Part 3 - Babylon 2026", ROOT / "dist/part3-babylon/PHAN3-E72.jar", "8a6f63e52211612dd608b755442e5bc316d06b003b54d2af09ba7e86bdaaa962"),
 ]
 
 BUILD_STEPS = [

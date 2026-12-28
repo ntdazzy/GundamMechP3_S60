@@ -668,9 +668,10 @@ def run_full_atoz_visual_review(open_html: bool = True):
             snap(vm, "10_battle_199_rookie_spar", g1, "Trận Tập Huấn Tân Thủ LV.1 (Battle 199)", "Bá Vương Hiệu Cấp 1 đấu tập 1v1 với Drone Tập Huấn trên mặt trận Chiến Hạm Sapphire.", req_thread="battle.cs")
 
             vm.label("[Chặng 1/8] Chiến thắng Battle 199 -> Qua Cửa Bắc đáp xuống Vành Đai Babylon (0121.se)")
-            vm.auto_win_battle(max_rounds=16)
-            # Lách sang trái 1 ô (x=12) vượt qua thân Drone (13,20) rồi tiến thẳng lên Cửa Bắc (y=18) -> /0121.se!
-            vm.act("K:-3:50 220 -1 320 -1 320 -1 1800")
+            vm.auto_win_battle(max_rounds=24)
+            vm.exit_to_map()
+            # Drone (13,20) đã biến mất sau Battle 199 -> giữ phím Lên (K:-1:480) đi thẳng từ (13,21) qua Cửa Bắc (13,18) vào /0121.se!
+            vm.act("K:-1:480 1800")
             for _ in range(16):
                 th = vm.threads()
                 if "battle.cs" in th:

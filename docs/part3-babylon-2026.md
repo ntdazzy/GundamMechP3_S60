@@ -6,15 +6,15 @@ Phiên bản **Phần 3 Độc Lập — `"Biệt Đội Siêu Robot 3: Bí Ẩn
 
 | Hạng mục | Thông số kỹ thuật |
 |---|---|
-| **JAR bàn giao Phần 3** | `dist/part3-babylon/PHAN3-E72.jar` (`3,311,147` byte) |
-| **SHA-256 `PHAN3-E72.jar`** | `92c312331b772be8747d22161bea50c774b568ee8804f1e1a45fbc36c6b5c729` |
+| **JAR bàn giao Phần 3** | `dist/part3-babylon/PHAN3-E72.jar` (`3,311,111` byte) |
+| **SHA-256 `PHAN3-E72.jar`** | `8a6f63e52211612dd608b755442e5bc316d06b003b54d2af09ba7e86bdaaa962` |
 | **Nhịp khung hình & Âm thanh** | `45 FPS` (`22ms`/frame, D-Pad repeat `(8, 5)`) + Luồng âm thanh nền bất đồng bộ `d.class` (`22` khe cache `Player`) + `0` lệnh `System.gc()` (triệt tiêu cả `11` điểm trên `8` class) + Bộ đệm Scene Graph `c.a[1024]` |
 | **Kiểm định Telemetry ARM11 E72** | `E72TelemetryVM.java` quét `34,655` frame xuyên suốt `14/14` kịch bản A-Z: tải CPU `1.55 ms/frame` (`7.0%`), Font Cache Hit `93.48%`, đỉnh `c.b = 96/1024`, trống `3,404 KB` ImageCache, **`0` lỗi hiển thị / logic** |
 | **Font hiển thị trên Nokia E72** | Bộ chữ Pixel-Art Tiếng Việt `12px` chống dính chữ/số (`/font.bin` kerning `+1px` trên `45` glyph sát rìa, dấu cách `4px` + `y.class` bộ đệm LRU `128` ảnh ARGB + `FontSize = 12`) |
 | **Tên hiển thị trên Nokia E72** | `MIDlet-Name: Biệt Đội Siêu Robot 3 Babylon` · `MIDlet-1: BĐSR 3 Babylon` |
 | **Khóa lưu Save RMS độc lập** | `mechHunterP3` & `mechHunterP3_f` (`0%` xung đột với `ZERO` hay `MAX`) |
 | **Tài nguyên đóng gói** | `579` tệp `.ie` · `280` tệp `.ae` · `130` bản đồ `.se` · `157` kịch bản `.cs` · `10` bảng `.te` · `20` hiệu ứng `.wav` · `5` nhạc nền `.mid` |
-| **Bảo toàn SHA-256 bản cũ** | `ZERO-E72.jar` (`7ab4159b...`), `MAX-E72.jar` (`bfd4cb6a...`), `MAX-FULL-E72.jar` (`d2043adb...`) nguyên vẹn `100%` |
+| **Bảo toàn SHA-256 bản trước** | `ZERO-E72.jar` (`7ab4159b...`), `MAX-E72.jar` (`6acdafa2...`), `MAX-FULL-E72.jar` (`6f4eb447...`) nguyên vẹn `100%` |
 
 ---
 
@@ -46,12 +46,15 @@ Phiên bản **Phần 3 Độc Lập — `"Biệt Đội Siêu Robot 3: Bí Ẩn
    - `15/15` bản đồ (`0120..0134.se`) sử dụng **15 bố cục địa hình `.se` hoàn toàn khác nhau** (`0` phòng lặp lại), kết hợp biến đổi đồng bộ cả `tilesets`, `overlays` lẫn `imgs` (`/0601..0702.ie`) cho 8 môi trường: *Boong Soái Hạm Sapphire, Vành Đai Thiên Thạch, Hải Cảng Citadel, Sa Mạc Đỏ Ur-Nammu, Rừng Tinh Thể Ngọc Lục Bảo Emmara, Sông Băng Borsippa, Tâm Bão Lượng Tử Tháp Babel, và Thánh Điện Hoàng Kim Marduk* (áp dụng đồng bộ cho cả 8 lưới chiến thuật `0109..0116.se`).
 7. **20 Hiệu Ứng Âm Thanh `.wav` (Hoạt Cảnh Tung Chiêu 3 Pha) & 5 Bản Nhạc Nền `.mid`:**
    - Hoạt cảnh chiến đấu trong `fight.cs` phát đầy đủ 3 lớp âm thanh theo từng động tác: **Pha 1 Nạp năng lượng / Cut-In (`/sfx_charge.wav` / `/sfx_ult.wav`) → Pha 2 Phản lực lao tới (`/sfx_boost.wav`) → Pha 3 Khai hỏa đúng hệ vũ khí (`/sfx_slash.wav`, `/sfx_gatling.wav`, `/sfx_missile.wav`, `/sfx_laser.wav`, `/sfx_cannon.wav`, `/sfx_beam_heavy.wav`) → Pha Va chạm Né đòn (`/sfx_dodge.wav`) / Trúng đòn (`/sfx_hit.wav`) / Nổ tung (`/sfx_boom.wav`)**, cùng âm thanh bộ đàm `/sfx_radio.wav`, Tinh thần `/sfx_spirit.wav` và điều hướng `/sfx_cursor.wav` / `/sfx_cancel.wav`.
+8. **Kiểm Định & Vá Triệt Để 100% Khung Xương Hoạt Cảnh Chiến Đấu (`fight.cs` / `.ae`) & Tâm Ngắm Bàn Cờ Chiến Thuật (`0009.ae` / `ani_aimer`):**
+   - Khôi phục đầy đủ `st[1..2]` (`prepare=0` & `attack=1` opcode `3`) từ cặp `st[10]/st[9]` gốc cho `0011.ae` (`NoBril` — khắc phục triệt để lỗi treo hoạt cảnh khi dùng `Quang Vũ Trảm`, `Thánh Kiếm Lượng Tử 00` và `Thánh Kiếm Marduk` không bấm `QUA >>`) và đồng bộ `0305.ae` (`st[3..4]`), kèm kiểm định tự động 100% tổ hợp `23` khung đồng minh + `7` Skin Gundam VIP + `127` khung địch + `126` vũ khí ngay trong `verify_phan3_jar`.
+   - Chuẩn hóa điểm neo `(ox = -1, oy = -1/0)` trong `ae_rig_builder.py::build_sd_token_4frame_ie` khớp tuyệt đối hệ quy chiếu `0009.ae` (`dx = -11, dy = -26`), triệt tiêu hoàn toàn độ lệch kép `(-12px, -24px)` giữa sprite `25×27`, bóng chân `/0012.ie`, thanh máu trên đầu (`y - 31`) và hồng tâm khóa mục tiêu đỏ `ani_aimer` (`/0074.ae`) cho toàn bộ Boss/Chiến Giáp mới & 7 Skin Gundam VIP (kèm chốt kiểm định tọa độ tự động trong `verify_phan3_jar`).
 
 ---
 
 ## 3. Lệnh Dựng Từ Mã Nguồn & Chép Sang Máy Nokia E72
 
 ```powershell
-python -B "c:\Users\NTD\Desktop\Gundam_Remake\tools\phan3\build_phan3.py"
-powershell -ExecutionPolicy Bypass -File "c:\Users\NTD\Desktop\Gundam_Remake\tools\phan3\push_phan3_e72.ps1"
+python -B src\part3-babylon\build_part3.py
+powershell -ExecutionPolicy Bypass -File src\part3-babylon\push_e72.ps1
 ```

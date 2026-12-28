@@ -11,9 +11,9 @@ Tất cả các bản phát hành trong `dist/` đều sử dụng khóa lưu tr
 | Phần | Tên phiên bản | Tệp `.jar` phát hành | Dung lượng | Khóa RMS | SHA-256 |
 |---|---|---|---:|---|---|
 | **Part 1** | Biệt Đội Siêu Robot ZERO (`320×240` V3) | `dist/part1-zero/ZERO-E72.jar` | `1,830,075 B` | `mechzero` | `7ab4159ba35f90ab...` |
-| **Part 2** | Biệt Đội Siêu Robot MAX (`320×240` V3) | `dist/part2-max/MAX-E72.jar` | `1,847,977 B` | `mechmax` | `bfd4cb6a0d32664f...` |
-| **Part 2+** | MAX Mở Rộng Full: *Quyết Chiến Tinh Hệ Linton* (Chương 7–12) | `dist/part2-max/MAX-FULL-E72.jar` | `1,955,621 B` | `mechmax` | `d2043adb64817a99...` |
-| **Part 3** | Biệt Đội Siêu Robot 3: *Bí Ẩn Tinh Vân Babylon* (2026 Remastered • `45 FPS`) | `dist/part3-babylon/PHAN3-E72.jar` | `3,310,890 B` | `mechHunterP3` | `8dbe9af531e49580...` |
+| **Part 2** | Biệt Đội Siêu Robot MAX (`320×240` V3) | `dist/part2-max/MAX-E72.jar` | `1,847,968 B` | `mechmax` | `6acdafa2cb490ea2...` |
+| **Part 2+** | MAX Mở Rộng Full: *Quyết Chiến Tinh Hệ Linton* (Chương 7–12) | `dist/part2-max/MAX-FULL-E72.jar` | `1,955,630 B` | `mechmax` | `6f4eb4472758c97a...` |
+| **Part 3** | Biệt Đội Siêu Robot 3: *Bí Ẩn Tinh Vân Babylon* (2026 Remastered • `45 FPS`) | `dist/part3-babylon/PHAN3-E72.jar` | `3,311,111 B` | `mechHunterP3` | `8a6f63e52211612d...` |
 
 ---
 
@@ -42,7 +42,7 @@ GundamMechP3_S60/
 │   │   └── push_e72.ps1                  # Chép & đối chiếu SHA-256 hai chiều lên Nokia E72
 │   ├── part2-max/                        # [PART 2] Biệt Đội Siêu Robot MAX & Mở Rộng Tinh Hệ Linton
 │   │   ├── build_part2.py                # Xuất MAX-E72.jar & MAX-FULL-E72.jar
-│   │   ├── max_text.py                   # Bộ ngắt dòng U.class & khóa miễn phí offline cq.class
+│   │   ├── max_text.py                   # Ngắt dòng U.class, khóa miễn phí cq.class, tối ưu GC & MrAn.b
 │   │   ├── assets_and_data.py             # Đội hình 4 Chiến Giáp, Hồng Ưng, Tinh Thần thứ 5 Cấp 20
 │   │   ├── linton_campaign.py            # Bản đồ & kịch bản Chương 7-12 (Tinh Hệ Linton)
 │   │   ├── vn_patches.json               # 678 chuỗi Việt hóa biên tập chuẩn cho MAX

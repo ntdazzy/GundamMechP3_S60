@@ -8,10 +8,10 @@ Hai gói cài đặt cho **Nokia E72-1 (Symbian S60v3 FP2 · Màn hình ngang ng
 |---|---|---|
 | **JAR nguồn** | `output/Biệt Đội Siêu Robot MAX 320x240 Việt Hóa Mod.jar` | `output/Biệt Đội Siêu Robot Zero 320x240 Việt Hóa Mod.jar` |
 | **SHA-256 nguồn** | `3db09ebaaa2e01663064fee76d023c5f9a8b7fa91ea2641d8e197d411109256e` | `d73e55dda6a26732887c21dfc3541986612c95eca4825e9af78688fd9f6185b0` |
-| **JAR bàn giao V3** | `dist/part2-max/MAX-E72.jar` (`1,847,975` byte) | `dist/part1-zero/ZERO-E72.jar` (`1,830,073` byte) |
-| **SHA-256 bản V3** | `bfd4cb6a0d32664f2a141fefd88d5453f63f5afee3520e75a055ac2b7b00bad2` | `7ab4159ba35f90ab57fbe77dc9e4376b5719d5803cdd90da0d9fbb212e9403b7` |
+| **JAR bàn giao V3** | `dist/part2-max/MAX-E72.jar` (`1,847,968` byte) | `dist/part1-zero/ZERO-E72.jar` (`1,830,075` byte) |
+| **SHA-256 bản V3** | `6acdafa2cb490ea2dcd70de8a8a418ff3dd1545fbb6d994a01264de64ad53eb4` | `7ab4159ba35f90ab57fbe77dc9e4376b5719d5803cdd90da0d9fbb212e9403b7` |
 | **Tổng mục con / Sửa đổi** | `991` mục · giữ nguyên `852` mục cấp gói (`145` mục con cập nhật kèm `678` chuỗi Việt hóa sạch) | `1,004` mục · giữ nguyên `844`, cập nhật `160` mục (kèm `2,421` chuỗi Việt hóa biên tập lại & tốc độ `x2`) |
-| **Bytecode `.class` J2ME** | Vá `2` lớp (`U.class` ngắt dòng `$N`/tiếng Việt, `cq.class` khóa cứng miễn phí SMS) chuẩn **CLDC 1.1 `v47.0`, `StackMap`** | Vá `3` lớp chữ (`y.class`, `c.class`, `al.class`) chuẩn **CLDC 1.1 `major=47, minor=0`, `StackMap` thuần** (`PayPlatform.class` đã mở khóa sẵn) |
+| **Bytecode `.class` J2ME** | Vá `4` lớp (`U.class` ngắt dòng `$N`/tiếng Việt, `cq.class` khóa cứng miễn phí SMS, `MrAn/b.class` xóa ngoại lệ `/TungND`, `javm/lang/system.class` tắt ép `System.gc()`) chuẩn **CLDC 1.1 `v47.0`, `StackMap`** | Vá `3` lớp chữ (`y.class`, `c.class`, `al.class`) chuẩn **CLDC 1.1 `major=47, minor=0`, `StackMap` thuần** (`PayPlatform.class` đã mở khóa sẵn) |
 | **Blob PNG gốc trong `.ie`** | Giữ nguyên byte-for-byte `431/431` file `.ie` (`1:1` pixel) | Giữ nguyên byte-for-byte `407/407` file `.ie` (`1:1` pixel) |
 | **Chỉ số Mod, Tiền & Tốc độ** | Giữ nguyên 100% (`9.999.999` vàng, chỉ số `10.000`, `100%` né/phản, `+30.000` công vũ khí, khóa miễn phí 100% không gửi SMS) | Giữ nguyên 100% chỉ số Mod + **Tăng tốc độ khung hình `x2` (`PerSecondFrame: 15 → 30` FPS)** + rút ngắn logo khởi động + khóa miễn phí 100% không gửi SMS |
 | **Biên tập Việt hóa & Nhạc** | Biên tập & chuẩn hóa `678` chuỗi (`642` `.cs` + `36` `.te`: sửa NFC/`font.bin`, xóa teen-code/lỗi dịch sai, chuẩn hóa `$N`/`$Cxx`) + giữ nguyên `13/13` `.mid` | Biên tập lại toàn diện `2,421` chuỗi (`2,130` `.cs` + `291` `.te` trên `121` kịch bản & `10` bảng: xóa 100% dấu câu Trung Quốc/lỗi dịch máy/vỡ tag `$`, đồng bộ tên Mech `0003.te`) + `13/13` `.mid` |
