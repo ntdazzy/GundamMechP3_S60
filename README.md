@@ -13,7 +13,7 @@ Tất cả các bản phát hành trong `dist/` đều sử dụng khóa lưu tr
 | **Part 1** | Biệt Đội Siêu Robot ZERO (`320×240` V3) | `dist/part1-zero/ZERO-E72.jar` | `1,830,075 B` | `mechzero` | `7ab4159ba35f90ab...` |
 | **Part 2** | Biệt Đội Siêu Robot MAX (`320×240` V3) | `dist/part2-max/MAX-E72.jar` | `1,847,977 B` | `mechmax` | `bfd4cb6a0d32664f...` |
 | **Part 2+** | MAX Mở Rộng Full: *Quyết Chiến Tinh Hệ Linton* (Chương 7–12) | `dist/part2-max/MAX-FULL-E72.jar` | `1,955,621 B` | `mechmax` | `d2043adb64817a99...` |
-| **Part 3** | Biệt Đội Siêu Robot 3: *Bí Ẩn Tinh Vân Babylon* (2026 Remastered • `45 FPS`) | `dist/part3-babylon/PHAN3-E72.jar` | `3,311,147 B` | `mechHunterP3` | `92c312331b772be8...` |
+| **Part 3** | Biệt Đội Siêu Robot 3: *Bí Ẩn Tinh Vân Babylon* (2026 Remastered • `45 FPS`) | `dist/part3-babylon/PHAN3-E72.jar` | `3,310,890 B` | `mechHunterP3` | `8dbe9af531e49580...` |
 
 ---
 
@@ -60,6 +60,9 @@ GundamMechP3_S60/
 │       ├── assets/                       # Nguồn sprite & poster Pixel-Art 2026 của Phần 3
 │       └── push_e72.ps1                  # Chép PHAN3-E72.jar lên Nokia E72
 ├── dist/                                 # Các gói .jar hoàn chỉnh sẵn sàng cài đặt lên máy E72
+├── tests/                                # Máy ảo hiển thị trực tiếp Nokia E72 & Kiểm thử chụp Full A-Z
+│   ├── LiveE72Viewer.java                # Cửa sổ GUI 320x240 phóng 3x Pixel-Art + Telemetry Scene Graph 9 lớp
+│   └── test_atoz_review.py               # Chạy live review chụp 40 ảnh A-Z (HTML dashboard) & chế độ --play
 └── docs/                                 # Tài liệu kỹ thuật chi tiết từng Phần
     ├── part1-zero-v3.md
     ├── part2-max-linton.md
@@ -91,3 +94,22 @@ powershell -ExecutionPolicy Bypass -File src\part1-zero\push_e72.ps1
 powershell -ExecutionPolicy Bypass -File src\part2-max\push_e72.ps1
 powershell -ExecutionPolicy Bypass -File src\part3-babylon\push_e72.ps1
 ```
+
+---
+
+## 4. Chạy Hiển Thị Trực Tiếp Trên PC & Kiểm Thử Chụp Full A-Z (`tests/`)
+
+### Chạy Live Test A-Z (hiển thị trực tiếp cửa sổ game + chụp 40 ảnh `320×240` & mở bảng Review HTML)
+```powershell
+python -B tests\test_atoz_review.py
+```
+- Mở cửa sổ máy ảo **Nokia E72 (`320×240` phóng `3x` Nearest-Neighbor = `960×720`)** kèm thanh thông số thời gian thực (`FPS`, tải CPU `ARM11`, hàng đợi vẽ `c.b/1024`, Nhiệm vụ, Vàng, Đội hình) và quét tự động 9 lớp Scene Graph (`c.c[1..9]`) bắt lỗi tràn khung/đè chữ/thiếu ký tự.
+- Xuất trọn bộ **40 ảnh chụp màn hình `320×240`** từ Khởi động → Tân Thủ → 6 Xưởng Nhanh → 6 Tab Menu VIP/`[THẦN]` → Quá Tải & Cut-In Tất Sát Kỹ → 5 Hành Tinh → Tháp Thử Thách → Đoàn Viên & Danh Đề vào `review/phan3-atoz/shots/` và tự mở bảng đối chiếu `review/phan3-atoz/index.html` (hỗ trợ zoom `1x / 2x / 3x`).
+
+### Mở cửa sổ chơi trực tiếp bằng bàn phím PC (lưu Save RMS thật)
+```powershell
+python -B tests\test_atoz_review.py --play          # Chơi Phần 3: Babylon (2026 Remastered)
+python -B tests\test_atoz_review.py --play part2    # Chơi Phần 2: MAX Mở Rộng Tinh Hệ Linton
+python -B tests\test_atoz_review.py --play part1    # Chơi Phần 1: ZERO (320x240 V3)
+```
+- **Phím điều khiển**: `Mũi tên / WASD` = D-Pad 4 hướng • `Enter / Space` = Phím Giữa (`-5`) • `Q / F1` = Phím Mềm Trái (`-6`) • `E / Esc / F2` = Phím Mềm Phải (`-7`) • `0–9` = Bàn phím số E72 (`Phím 7` bật nhanh Radar GPS nhiệm vụ) • `F12` = Chụp nhanh ảnh PNG `320×240`.

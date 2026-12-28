@@ -1456,7 +1456,7 @@ def build_fight_attack_start_func(fn_name: str = "onAttackStart_2") -> CsFunc:
     fn.push_local(3); fn.push_int(22); fn.emit(19, 3)
     fn.emit_jmp(15, ci_dn)
 
-    fn.call("setRenderLayer_1", 6)
+    fn.call("setRenderLayer_1", 8)
     fn.call("maskRegion_6", 0, 76, 320, 70, 0, 218)
 
     fn.call("setColor_1", 22)
@@ -1669,7 +1669,7 @@ def build_sleek_action_name_func(fn_name: str = "drawActionName_0") -> CsFunc:
     fn.push_local(6); fn.push_local(2); fn.emit(19, 3)
     fn.emit_jmp(15, outer_lp)
 
-    fn.call("setRenderLayer_1", 6)
+    fn.call("setRenderLayer_1", 8)
     fn.push_local(7)
     fn.push_local(1); fn.push_int(12); fn.emit(19, 12)
     fn.push_local(5); fn.push_int(24); fn.push_int(0); fn.push_int(224)
@@ -1988,7 +1988,7 @@ def patch_battle_cs(raw: bytes) -> bytes:
 
         p_ctl.push_str("Quá Tải Lõi: +60% Công & Phá 30% Giáp!"),
         p_ctl.push_int(15), p_ctl.ins(13, p_ctl.str_id("showActionName_1")), p_ctl.ins(9, 0),
-        p_ctl.push_int(160), p_ctl.push_int(15), p_ctl.ins(13, p_ctl.str_id("WaitTime_1")), p_ctl.ins(9, 0),
+        p_ctl.push_int(1050), p_ctl.push_int(15), p_ctl.ins(13, p_ctl.str_id("WaitTime_1")), p_ctl.ins(9, 0),
         p_ctl.jmp(16, "L_OD_REOPEN"),
     ]
     p_ctl.insert_before_pc(337, overdrive_blk, after_label=False)
@@ -2030,6 +2030,7 @@ def patch_battle_cs(raw: bytes) -> bytes:
         p_re.lbl("L_RE_STORM_MSG"),
         p_re.push_str("Bão Từ Tinh Vân: Toàn đội +25 Thanh S & +15% SP!"),
         p_re.push_int(8), p_re.ins(13, p_re.str_id("showActionName_1")), p_re.ins(9, 0),
+        p_re.push_int(1050), p_re.push_int(8), p_re.ins(13, p_re.str_id("WaitTime_1")), p_re.ins(9, 0),
         p_re.lbl("L_RE_STORM_END"),
     ], after_label=False)
     p_re.commit()

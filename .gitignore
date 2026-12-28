@@ -4,7 +4,9 @@ __pycache__/
 *$py.class
 *.class
 
-# Temporary / test / log artifacts
+# Temporary / test / log / local review output artifacts
+.cache/
+review/
 work/
 tmp/
 temp/
@@ -22,8 +24,9 @@ logs/
 Thumbs.db
 Desktop.ini
 
-# Unrelated local projects excluded from this repository
+# Unrelated local projects & external emulator bundles excluded from this repository
 /_other_projects/
+/E72i_Emulator/
 
 # Explicitly track final release JARs, base ROMs, and J2ME compile-time API stubs
 !dist/**/*.jar

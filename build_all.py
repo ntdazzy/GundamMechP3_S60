@@ -16,7 +16,7 @@ EXPECTED_FINAL_JARS = [
     ("Part 1 - ZERO", ROOT / "dist/part1-zero/ZERO-E72.jar", "7ab4159ba35f90ab57fbe77dc9e4376b5719d5803cdd90da0d9fbb212e9403b7"),
     ("Part 2 - MAX Base", ROOT / "dist/part2-max/MAX-E72.jar", "bfd4cb6a0d32664f2a141fefd88d5453f63f5afee3520e75a055ac2b7b00bad2"),
     ("Part 2 - MAX Linton", ROOT / "dist/part2-max/MAX-FULL-E72.jar", "d2043adb64817a9926a3e188fd9d618f881c6de51fcd5a320e9f07f7fff0c4c3"),
-    ("Part 3 - Babylon 2026", ROOT / "dist/part3-babylon/PHAN3-E72.jar", "92c312331b772be8747d22161bea50c774b568ee8804f1e1a45fbc36c6b5c729"),
+    ("Part 3 - Babylon 2026", ROOT / "dist/part3-babylon/PHAN3-E72.jar", "8dbe9af531e49580b1131f3a383d4129c09cd9203412ac96fe23a2d66c3b3013"),
 ]
 
 BUILD_STEPS = [
