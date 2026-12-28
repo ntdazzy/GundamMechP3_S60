@@ -1,0 +1,932 @@
+{
+  "cs": {
+    "0004.cs": {
+      "16": "Oa, oa!!",
+      "21": "Đúng vậy, không thấy trước ngực ta có $C21Huy hiệu Hunter Tam Tinh$C20 sao.",
+      "27": "Ha ha, đợi cháu cao lớn thêm chút nữa đã! Thợ săn tiền thưởng không chỉ biết ra oai đâu, mà phải chiến đấu với lũ hải tặc hung ác nhất đấy!",
+      "40": "Hì hì…",
+      "43": "Tiểu quỷ! Còn dám ra điều kiện với cha à? Đừng tưởng cha không biết con đang lén lắp ráp Mech sau lưng ta nhé. Nếu con ngoan ngoãn nghe lời, cha sẽ truyền cho con một phần bí kíp thần bí……",
+      "58": "Felix, ta và cô Ellen có chuyện cần trao đổi, con thay ta đến $C21Nhà máy cơ khí$C20 một chuyến. Mech của ông Colt vừa thay động cơ lại gặp trục trặc rồi, con qua xem là chuyện gì."
+    },
+    "0006.cs": {
+      "17": "Đây là hình hồi nhỏ mình chụp cùng cha mà. Cha……",
+      "28": "Hình như có lối đi ngầm xuất hiện, chắc đây là thứ cha muốn cho mình biết. Mau xuống xem sao.",
+      "32": "Đến tầng hầm dưới phòng cha trong tiệm sửa chữa xem xét (phía trên cùng Khu dân cư)"
+    },
+    "0007.cs": {
+      "3": "$A01Mười năm sau$NKelami……",
+      "14": "Tức quá! Game over mất rồi, còn thiếu chút xíu nữa là thắng! Làm thế nào đánh bại được Ma Vương Hải Tặc nhỉ?",
+      "24": "$C22Giờ bạn có thể tự do di chuyển bằng phím điều hướng hoặc phím 2, 8, 4, 6 (T, B, F, H). Hãy thử ra khỏi phòng xem sao!"
+    },
+    "0008.cs": {
+      "17": "Đây là cái gì? Có phải Chó Cường Hóa cần tiêu diệt trong nhiệm vụ săn thưởng không!",
+      "24": "Hai con này không phải Chó Cường Hóa mà nhiệm vụ yêu cầu, vào sâu bên trong xem sao.",
+      "28": "Có NoBril ở đây, chúng kéo đến bao nhiêu ta diệt bấy nhiêu.",
+      "29": "Hì hì, phía trước có một bảo rương!!",
+      "36": "Oa! Ra là một món vũ khí!!!",
+      "42": "Đúng vậy, con trai. Vũ khí vừa tìm được tuy lực công kích tương đương trang bị hiện tại, nhưng có kèm kỹ năng Vũ Khí Địa Đồ, nói đơn giản là có khả năng công kích nhóm.",
+      "48": "Để trang bị thử xem Vũ Khí Địa Đồ lợi hại cỡ nào, ha ha.",
+      "51": "$C22Vào mục $C21Menu - Trang bị$C22 để thay đổi vũ khí",
+      "53": "$C22Chú ý: Mech bắt buộc phải có vũ khí, nên ô trang bị vũ khí không thể để trống!!"
+    },
+    "0009.cs": {
+      "19": "Ha ha, giải quyết xong, giờ nhanh trở về công ty tiền thưởng thôi.",
+      "30": "Nhóc Dauno đừng khóc nữa, cha và em trai của nhóc đang chờ bên ngoài đấy."
+    },
+    "0010.cs": {
+      "20": "Vài phút trôi qua……",
+      "24": "Đăng ký xong. Theo quy định, thợ săn tiền thưởng mới đăng ký trước tiên phải hoàn thành một nhiệm vụ.",
+      "25": "Nội dung nhiệm vụ cụ thể:$N$C22Mục tiêu: $C20Tiêu diệt Chó Cường Hóa$N$C22Độ nguy hiểm: $C20Thấp$N$C22Tiền thưởng: $C202000$N$C22Địa điểm: $C20Nhà xưởng bỏ hoang Khu đang quy hoạch",
+      "36": "Nhiệm vụ đã hoàn thành!!",
+      "43": "Hì hì, giờ mình cũng là thợ săn tiền thưởng rồi!!! Cha mà biết chắc sẽ vui lắm.",
+      "51": "Rõ rồi, từ giờ cháu sẽ nhận thêm nhiều nhiệm vụ để kiếm tiền, trở thành thợ săn tiền thưởng giỏi nhất. Cháu phải đến $C21Sân bay$C20 rồi, tạm biệt."
+    },
+    "0011.cs": {
+      "16": "Chiếc Mech đầu tiên của ta - $C21Hercules$C20. Tuy được lắp ráp từ linh kiện cũ, nhưng ta tin nó sẽ đánh bại được Ma Vương Hải Tặc, giờ khởi động mày cái nào!",
+      "41": "Úi…… lệch rồi…………",
+      "42": "Ha ha, tỉ lệ trúng mục tiêu tuy không cao, nhưng uy lực thì rất mạnh. Để mình điều chỉnh lại thiết bị ngắm bắn xem sao.",
+      "47": "Chuyện gì xảy ra vậy?!"
+    },
+    "0012.cs": {
+      "8": "Lại thêm một cỗ máy nữa! Đã 3 chiếc rồi! Tiếp tục như vậy ta đến phá sản mất!",
+      "17": "$C22Tưởng chuyện gì nghiêm trọng. Hóa ra chỉ là bảng mạch động cơ bị đoản mạch, kiểu này chỉ cần 2 phút là xong! À vừa hay…… 'Hercules' của mình đang thiếu một khối động cơ. Hì hì, chi bằng mượn tạm cái này dùng hai ngày.",
+      "22": "Ba ngày! Trời ạ! Quá lâu!",
+      "23": "Hay ngài đổi cái mới đi. Chúng tôi sẽ giảm giá 10% cho ngài.",
+      "25": "$C22Hì hì, mưu kế thành công rồi.",
+      "32": "$C22Hì hì, có được rồi. Đem động cơ về căn cứ bí mật của mình trước đã.",
+      "33": "$C22Căn cứ bí mật nằm ở $C21phía dưới bên phải nhà mình.",
+      "40": "Đến căn cứ bí mật của Felix (phía trên bên phải Khu dân cư)"
+    },
+    "0013.cs": {
+      "20": "Vâng, cảm ơn chú.",
+      "36": "Cậu mang theo Mech nên không thể lên phi thuyền. Nếu trở thành thợ săn tiền thưởng thì cậu sẽ có đặc quyền này."
+    },
+    "0014.cs": {
+      "23": "Cha!!",
+      "35": "Sao dưới phòng cha lại có…… nhiều…… cỗ Mech lợi hại thế này……",
+      "36": "Con trai, cha biết con rất muốn trở thành một thợ săn tiền thưởng xuất sắc, chắc chắn con cần có một cỗ Mech của riêng mình.",
+      "42": "Mech này chính là $C21NoKing$C20, lực công kích của nó rất mạnh, chỉ số bọc thép siêu cao, trên đất liền nó là vô địch. Nhưng do khung máy rất nặng nên tốc độ di chuyển có hạn, khi gặp đối thủ không chiến và hải chiến sẽ khá vất vả, dù có đánh bại hải tặc nhưng nếu chúng bỏ chạy con cũng không đuổi kịp.",
+      "46": "Còn cỗ máy này thì sao hả cha? Coi bộ nó trang bị được rất nhiều vũ khí.",
+      "47": "Cỗ Mech này là $C21Nobird$C20, công kích tầm xa rất chuẩn xác, tốc độ di chuyển cực nhanh, năng lực không chiến thuộc hàng nhất lưu. Nhưng khả năng phòng ngự hơi yếu, không thích hợp tác chiến đơn độc.",
+      "49": "Cỗ Mech này là $C21NoBril$C20, vương giả của dòng Mech chiến đấu, cũng là cỗ Mech năm xưa cha yêu thích nhất!",
+      "50": "Oa!!! Ngầu quá! Nhưng sao nó không cầm vũ khí vậy cha?",
+      "52": "NoBril là Mech có năng lực tổng hợp mạnh nhất, Tất Sát Kỹ $C21Siêu Cấp$C20 của nó có thể nói là tuyệt kỹ mạnh nhất vũ trụ!!!",
+      "70": "Đồ để trong bảo rương phía dưới kia, con đến mở ra đi.",
+      "74": "Đây là $C21hợp kim$C20.",
+      "77": "Từ từ???",
+      "78": "Trên NoBril ta đã cài chip thông minh của cha, nên suốt dọc đường ta sẽ gửi thông tin chỉ dẫn cho con. Lên đường đi, con trai của ta, nhất định phải cẩn thận."
+    },
+    "0016.cs": {
+      "40": "Làm sao để đăng ký trở thành thợ săn tiền thưởng??",
+      "59": "Không thể nào!! Arge.",
+      "66": "Khu vực này chính là Khu Thương Mại của Kelami, quán bar là nơi đông khách qua lại nhất, vào đó có thể nghe ngóng được đủ loại tin tức.",
+      "72": "Vậy ạ, để cháu suy nghĩ xem sao.",
+      "78": "Cảm ơn cháu nhiều lắm! Nhờ cháu mang Bộ Cảm Quang Xoắn Ốc này giao tận tay ông Vincent ở cửa hàng vũ khí trên hành tinh $C22Geelong$C20 nhé."
+    },
+    "0017.cs": {
+      "22": "Hay quá, vậy bắt đầu hỏi đi.",
+      "30": "Đáp sai! Đáp án chính xác là $C21Giá trị <SP>$C20, hãy cố gắng hơn!",
+      "35": "Trả lời chính xác, rất tốt!!",
+      "36": "Đáp sai! Đáp án chính xác là $C21Tinh thần$C20, hãy cố gắng hơn!",
+      "41": "Trả lời chính xác, rất tuyệt vời!!!",
+      "42": "Đáp sai! Đáp án chính xác là $C21Thuộc tính$C20!",
+      "53": "Ở những nơi khác cũng có các Tinh Linh Dauno thích đố vui, trả lời đúng sẽ nhận được phần thưởng rất phong phú!",
+      "65": "Ừm? Sao trước cửa nhà xưởng bỏ hoang lại có hai Tinh Linh Dauno thế này.",
+      "66": "Phiền hai vị nhường đường một chút, tôi cần vào nhà xưởng bỏ hoang làm nhiệm vụ.",
+      "67": "Không được vào! Chúng tôi phải ở đây đợi anh trai ra!",
+      "69": "Một đứa con của tôi chạy vào trong chơi, đến giờ vẫn chưa thấy ra.",
+      "70": "Vậy sao không vào trong tìm thử?",
+      "71": "Mất dấu ở đâu thì đứng chờ đúng ở đó, đây là quy tắc của tộc Dauno.",
+      "72": "Hai người có thể đứng sang bên cạnh chờ mà, sao lại chắn ngay cửa ra vào?",
+      "73": "Không được! Anh trai biến mất ngay tại cửa này nên bắt buộc phải đứng ngay cửa chờ.",
+      "74": "Chưa đợi được con ra thì tôi quyết không nhường đường đâu.",
+      "75": "$C22Đúng là tộc Dauno, suy nghĩ thật đơn giản…… nhưng họ cứ chắn ngay cửa mãi cũng không phải cách, phải dọa họ một chút để họ nhường đường mới được……",
+      "76": "Hai người có biết không, trong nhà xưởng có Chó Cường Hóa đấy, chúng có thể làm hại đứa bé.",
+      "77": "Chó Robot!!! Vậy làm sao bây giờ!",
+      "78": "Đương nhiên là có cách, vừa hay tôi đang định vào tiêu diệt Chó Cường Hóa, sẵn tiện giúp bác tìm đứa bé luôn.",
+      "79": "Ồ, vậy chúng tôi cần làm gì?",
+      "80": "Nhường đường là được rồi!",
+      "87": "Đừng mơ tưởng, tớ không cho cậu kẹo đâu.",
+      "89": "Tớ đâu có nhìn kẹo, tớ nhìn cậu mà!"
+    },
+    "0018.cs": {
+      "13": "$C22Căn cứ bí mật ở phía trên bên phải Khu dân cư",
+      "20": "$C22Từ phía dưới bên phải Khu dân cư đi tới Cảng Inteli……",
+      "38": "Á~ Không! Cha ơi!",
+      "53": "Rõ, lão đại!",
+      "55": "Lời nhắc: Sử dụng vũ khí sẽ tiêu hao SP, có thể hồi phục SP qua lệnh <Tiếp tế>.",
+      "56": "Nhấn phím Xác nhận chọn <Vũ khí>",
+      "59": "Nhấn phím Xác nhận chọn <Laser Nhiệt Năng>",
+      "60": "Nhấn phím Xác nhận để phát động công kích",
+      "77": "Hồng Ưng…… Rey! Thợ săn tiền thưởng mạnh nhất!!! Tại sao ngươi lại ở đây?",
+      "81": "Nhấn phím Xuống di chuyển đến <Điện Từ Xoắn Ốc T>",
+      "83": "Nhấn phím Xác nhận chọn <Điện Từ Xoắn Ốc T>",
+      "84": "Nhấn phím Phải để chuyển đổi mục tiêu",
+      "86": "Lời nhắc: Khi công kích hoặc bị công kích, thanh <S> sẽ tăng lên. Khi thanh <S> đầy có thể phát động chỉ lệnh Tinh thần mà không tốn lượt.",
+      "87": "Nhấn phím Xuống di chuyển đến <Tinh thần>",
+      "88": "Nhấn phím Xác nhận chọn <Tinh thần>",
+      "89": "Nhấn phím Xác nhận chọn <Nhiệt Huyết>",
+      "90": "Nhấn phím Xác nhận để sử dụng chỉ lệnh",
+      "91": "Nhấn phím Xuống di chuyển đến <Ngân Hà Bão Táp>",
+      "92": "Nhấn phím Xác nhận chọn <Ngân Hà Bão Táp>",
+      "93": "Rey! Thực lực quả nhiên đáng gờm!!",
+      "94": "Nhưng ta cũng không phải kẻ dễ chọc đâu!!",
+      "95": "Nhóc, ngươi là con của Jack? Ta là thủ lĩnh hải tặc Gerrard! Nếu muốn cứu cha ngươi hãy tới tìm ta, với thiên tài thiết kế Mech như ông ta, bọn ta nhất định sẽ tiếp đãi chu đáo! Ha ha ha……",
+      "99": "Cha! Cha…… hu hu…… cha…… con muốn đi cứu cha!",
+      "106": "Đúng rồi, cha dặn nếu không thấy cha ở nhà thì hãy vào phòng xem $C22bức ảnh treo trên tường cạnh bàn làm việc$C20.",
+      "107": "Đến phòng của cha tìm manh mối (phía trên cùng Khu dân cư)",
+      "134": "Hì hì, sắp hoàn thành rồi, giờ chỉ còn thiếu hệ thống động lực, tớ đang nghĩ cách...",
+      "141": "Felix, dạo này tiệm sửa chữa nhà cháu làm ăn phát đạt quá nhỉ, có định sang hành tinh lân cận mở chi nhánh không, làm ăn lớn còn có thể gọi vốn lên sàn đấy!",
+      "142": "Gọi vốn lên sàn ư? Cháu không rành mấy chuyện đó, cháu chỉ muốn làm một thợ săn tiền thưởng thật phong cách thôi.",
+      "147": "Căn cứ bí mật của cậu ai mà chẳng biết, ai bảo mỗi lần khởi động máy đều gây ra âm thanh lớn như vậy."
+    },
+    "0022.cs": {
+      "5": "$A01Felix vừa đến Cửa hàng tinh chỉnh Mech$Nhình ảnh Jack bỗng xuất hiện……",
+      "13": "Ta cũng vì tốt cho con thôi. Nói vào việc chính đi, Mech tổng cộng có bốn bộ phận có thể cải tiến, mỗi bộ phận có 8 bậc nâng cấp, đương nhiên cần đủ tiền và nguyên liệu tương ứng. Nhớ đừng dồn hết tiền vào cải tiến, vũ khí cũng rất quan trọng.",
+      "14": "Con hiểu rồi, con sẽ cải tiến NoBril ngay bây giờ."
+    },
+    "0023.cs": {
+      "19": "Ta tuyệt đối không thể nào say được, ha ha ha……&^@%&#^*……",
+      "26": "Thằng bé nhà Jack tên là Chris? À không, hình như là Ellis, mà cũng không đúng……",
+      "28": "A…… đúng đúng đúng, chính là Felix.",
+      "44": "Haizz, đã không giúp thì chớ lại còn tới hỏi ta nữa, thôi kệ, uống tiếp đã."
+    },
+    "0032.cs": {
+      "6": "Năm Công nguyên 2315, khoa học$Nkỹ thuật phát triển tới thời kỳ đỉnh cao$N$NDấu chân nhân loại đã vươn tới$Nmọi ngóc ngách xa xôi nhất của vũ trụ$NTuy nhiên...$N$NCuộc chiến tranh đoạt nguồn năng lượng$Nchưa bao giờ chấm dứt...$N$NTại hành tinh Maya xa xôi$Nmột tiểu hành tinh thần bí$Nmối nguy hiểm đã lặng lẽ ập đến$N...",
+      "20": "Đứng lại!!!",
+      "21": "Quân Deche",
+      "53": "$A01Song phương kịch chiến……$Ntiểu hành tinh bỗng phát nổ dữ dội",
+      "55": "$A01Jack và Ellen$Nnhân cơ hội thoát khỏi tinh cầu……"
+    },
+    "0036.cs": {
+      "14": "$A01Thang máy đang đi lên……"
+    },
+    "0037.cs": {
+      "58": "Hay đến Khu dân cư tìm $C21Keno$C20 trước!",
+      "89": "Cái gì! Ý ngài là bên trong đang giao chiến sao!!!",
+      "92": "Không sai! Giờ các cậu được biên chế vào đội chiến đấu lâm thời để đánh lui Quân Deche trong sân bay, ai kháng lệnh sẽ bị xử tội gián điệp Quân Deche.",
+      "95": "Hì hì! Cái này……",
+      "127": "$C22Đúng là điều khoản bá đạo……",
+      "132": "…… Đừng quá buồn phiền làm gì, cũ không đi thì sao mới tới được……",
+      "141": "Giữ gìn an ninh trật tự Khu Thương Mại là trách nhiệm và nghĩa vụ của ta, tiểu tử, dám huênh hoang ở đây ta sẽ bẻ gãy cánh tay của cậu đấy!",
+      "143": "Tiểu tử, cậu có $C21Kim loại siêu vonfram$C20 không?",
+      "145": "$C21Kim loại siêu vonfram?$C20 Tôi không có…… hơn nữa, thứ này đâu dùng để cải tiến Mech được, chắc chắn tôi không có rồi!",
+      "149": "$C22Giá gấp đôi? Nếu tìm được bán cho hắn thì hời to, mình lại có tiền cải tiến NoBril!",
+      "162": "$C22Ha ha, quỹ cải tiến NoBril của mình lại có thêm một khoản rồi!",
+      "166": "$C22Thôi bỏ đi, mình cứ giữ lại thì hơn!",
+      "167": "$C21Kim loại siêu vonfram?$C20 Có chứ…… sao vậy?",
+      "169": "Gấp đôi ư? $C22Oa…… không ngờ thứ này đáng giá như vậy, dù sao cũng không dùng để cải tiến Mech được, hay bán luôn cho xong! Thế là lại có thêm một khoản kinh phí cải tiến Mech!",
+      "189": "Cho cậu biết một bí mật, bên trong $C21Quặng mỏ số 7$C20 có lượng lớn Thú Máy, nếu đang túng tiền có thể vào đó đánh quái kiếm tiền đấy!",
+      "190": "Các cậu có Thủy Tinh không, chỗ ta có thể dùng Thủy Tinh đổi lấy đủ loại bộ kiện Mech đấy.",
+      "194": "Ta là thương nhân vũ khí lưu động, ở chỗ ta cũng có thể mua được nhiều món hàng tốt đấy."
+    },
+    "0038.cs": {
+      "31": "Thợ săn tiền thưởng thì không vấn đề gì. Theo quy định, cậu phải đến $C21Công ty tiền thưởng$C20 Geelong đăng ký trước, đây là nghĩa vụ của thợ săn tiền thưởng.",
+      "33": "Tàu bay đỗ bên ngoài sẽ đưa cậu tới khu vực cần đến, văn phòng đặt tại Khu Thương Mại.",
+      "34": "Vâng, cảm ơn chú!",
+      "53": "Nơi này là lối vận chuyển chuyên dụng của quân đội, không được phép thì không thể vào!",
+      "54": "Tôi có giấy thông hành đặc biệt của quân đội.",
+      "63": "Đi thôi, Felix! Chúng ta sang đó chuyển tàu khác bay tiếp đến tinh cầu Atlan!",
+      "64": "$C22Sao cái số mình lúc nào cũng không thoát khỏi kiếp chuyển tàu thế nhỉ……",
+      "76": "$C22Felix sẽ đối mặt với những kẻ địch nào và liệu có cứu được cha mình là Jack không? Mở khóa toàn bộ cốt truyện tiếp theo hoàn toàn miễn phí (không gửi SMS). Bạn có muốn tiếp tục không?",
+      "83": "Felix, chẳng phải con muốn trở thành thợ săn tiền thưởng mạnh nhất vũ trụ sao, chẳng lẽ con định bỏ cuộc không cứu cha nữa à, đừng làm cha thất vọng……!",
+      "104": "Ha ha, thứ này không đo bằng tiền được! Ta đặc biệt trao tặng hai đứa $C21Huy hiệu Silver star$C20!",
+      "111": "Đúng rồi! Thưa Thượng tá, vừa nãy sĩ quan kia nói sân bay đã tê liệt, mà chúng cháu lại có việc rất quan trọng phải đến tinh cầu Atlan, ngài có thể giúp tụi cháu không?",
+      "117": "Rõ, thưa chỉ huy!",
+      "119": "Felix! Xem ra chúng ta chỉ còn cách đi nhờ phi thuyền quân sự để rời khỏi đây thôi!",
+      "122": "Đây là chuyến bay đến $C21Kelami$C20.",
+      "123": "$A01$C21Kelami$C20 là một tiểu hành tinh xa xôi nhưng yên bình và tĩnh lặng. Bạn có muốn đến không?",
+      "133": "Ơ…… thôi, cháu không làm đâu, cảm ơn chú ạ!",
+      "140": "Không có giấy thông hành chuyên dụng của quân đội mà đòi đi qua, đúng là ngây thơ thật!",
+      "141": "Phi thuyền quân sự chỉ có thể đến $C21Orcon$C20.",
+      "142": "$A01$C21Orcon$C20 là trung tâm chính phủ Liba đồng thời là trung tâm chế tạo Mech. Bạn có muốn đến không?"
+    },
+    "0039.cs": {
+      "23": "Chú không sao chứ!",
+      "26": "Phần lớn mọi người đều ở tầng đáy hầm mỏ, giờ không biết tình hình trong đó ra sao. Đây là $C21Chìa khóa$C20 thang máy xuống tầng đáy, mau đi cứu họ!",
+      "36": "Đây là một con chip rất quý, nhiều thợ săn tiền thưởng trả giá cao ta cũng không nỡ bán. Khi trang bị sẽ tăng mạnh $C21Tỉ lệ phản kích$C20 cho Mech, cậu sẽ mạnh lên rất nhiều!",
+      "43": "$C22Vào $C21Menu - Trang bị - Bộ kiện$C22 để lắp Chíp Tử Thần",
+      "50": "$A01Thang máy đang đi xuống……",
+      "64": "$C22Ra tên nhóc này định hớt tay trên, không thể để hắn vượt mặt…… $C20Đã đều vì cứu người cả, vậy phiền cậu mở cửa nhanh giùm một chút!"
+    },
+    "0041.cs": {
+      "26": "Bạn có muốn lên xe goòng không?"
+    },
+    "0042.cs": {
+      "6": "Khu vực khai thác mỏ Geelong - Tầng 4",
+      "34": "Trời đất! Nhiều Thú Máy thế này! Trận này đánh mệt nghỉ đây!",
+      "52": "Này, tân binh! Diệt được mấy con rồi?",
+      "53": "Hì hì…… hẳn bốn con đấy nhé!",
+      "55": "Dĩ nhiên, NoBril của tôi không phải Mech tầm thường đâu!",
+      "58": "Oa! Mới chốc lát mà cậu tiêu diệt được nhiều quá, thật lợi hại!",
+      "69": "Tân binh, cẩn thận đấy, con quái này sắp giãy chết phản đòn lần cuối rồi……",
+      "71": "Không xong, $C21Chíp Tử Thần$C20 truyền tải năng lượng quá mức, Mech không nhúc nhích được!!!",
+      "84": "Yên tâm đi, hư hại không nghiêm trọng đâu, trên NoBril có sẵn dụng cụ sửa chữa, để tôi sửa giúp cậu ngay!",
+      "85": "Chẳng lẽ cậu còn biết sửa cả Mech sao………………",
+      "94": "Không có gì, cậu cũng giúp tôi sửa xong Venus rồi mà! Chúng ta huề nhau! À phải rồi, tôi là Karina, gia tộc tôi đời đời đều là thợ săn tiền thưởng. Còn cậu? Đâu thể cứ gọi cậu là tân binh mãi được!",
+      "95": "Tôi là Felix! Ra cả nhà cậu đều là thợ săn tiền thưởng, hèn chi lợi hại như vậy.",
+      "96": "Ha ha, Felix, nhìn là biết cậu vẫn còn là một thợ săn tiền thưởng non tay lắm."
+    },
+    "0043.cs": {
+      "20": "Vội vàng cái gì mà không biết xếp hàng thế, thật vô duyên!",
+      "27": "Này nhóc! Nhường đường đi chứ, đừng cản trở chị đây đi làm nhiệm vụ.",
+      "32": "Ừm, mã số 20599527, thợ săn tiền thưởng sơ cấp. Cậu tới đúng lúc lắm, hiện có một nhiệm vụ khẩn cấp, cậu có muốn nhận không?",
+      "36": "$C22Hu hu…… gì mà rất thích hợp chứ! Chẳng phải là phân biệt đối xử theo cấp bậc sao…… $C20Đành…… đành vậy! Tôi nhận!",
+      "44": "Nội dung nhiệm vụ cụ thể:$N$C22Mục tiêu: $C20Tìm kiếm thợ mỏ mất tích$N$C22Độ nguy hiểm: $C20Thấp$N$C22Tiền thưởng: $C208000$N$C22Địa điểm: $C20Quặng mỏ số 8",
+      "59": "Ừm! Tôi cũng nghĩ vậy, cứ nhớ tới lời chú Keno chê tôi làm mai một NoBril là thấy buồn, tôi phải làm cho NoBril mạnh mẽ hơn mới được!"
+    },
+    "0045.cs": {
+      "29": "Trời ạ, cháu vừa nói là chưa đủ tuổi uống rượu mà chú đã quên nhanh thế rồi!",
+      "44": "Thật sao? Cảm ơn cậu rất nhiều, tôi chỉ cần 200 vừa đủ tiền về nhà thôi!",
+      "48": "Ông anh ơi…… tôi còn chưa đưa cách liên lạc với số tài khoản ngân hàng Liba mà…… anh định trả tiền kiểu gì đây?",
+      "50": "…… Vậy thôi bỏ đi, dù sao cũng cảm ơn cậu!"
+    },
+    "0046.cs": {
+      "30": "Cái lão Lyn kia, nhờ gửi giúp Bộ Cảm Quang Xoắn Ốc mà mãi giờ mới tới nơi.",
+      "31": "Cám ơn cháu, Felix. Đây là phần thưởng cho cháu."
+    },
+    "0047.cs": {
+      "17": "Này này! Felix, cậu tưởng có thể thành đệ nhất vũ trụ ngay lập tức chắc! Cải tiến lên cấp cao nhất tốn rất nhiều $C21tiền$C20 và $C21hợp kim$C20, hiện giờ chúng ta chưa có đủ, mà tạm thời cũng chưa cần cải tiến một mạch lên cấp tối đa đâu.",
+      "18": "Ái chà, xin lỗi, tại phấn khích quá…… vậy giờ làm thế nào?",
+      "19": "Trước mắt chúng ta cần cải tiến nâng cấp $C21HP$C20 và $C21Chỉ số bọc thép$C20 trước!",
+      "20": "Được rồi, trước tiên hãy chọn Mech cần cải tiến.",
+      "23": "$A00Lời nhắc: Trong lần cải tiến đầu tiên,$Nnên nâng trước 1 cấp $C21Chỉ số bọc thép"
+    },
+    "0048.cs": {
+      "12": "Angus chồng cô lại quên mang điện thoại Liba rồi, lát nữa cô của bọn trẻ sắp ghé chơi nên cô không ra ngoài được, cháu có thể giúp cô một tay không?",
+      "24": "Ơ…… xin lỗi cô, cháu e là giờ không có thời gian."
+    },
+    "0049.cs": {
+      "9": "Cha em là thợ mỏ xuất sắc nhất Geelong, ông đào được thứ gì đó rất nhiều nhưng chưa bao giờ cho em nhìn…… ông bảo vì nó là của chính phủ.",
+      "26": "$C22Hì hì…… anh hùng ư? Nghe oai thật đấy!",
+      "37": "Nếu có dịp lại ghé nhà chơi nhé, gia đình tôi lúc nào cũng hoan nghênh cậu!",
+      "39": "Nếu có dịp lại ghé nhà chơi nhé, gia đình tôi chắc chắn sẽ rất vui!",
+      "40": "Chồng tôi, Karl, là đội trưởng khu mỏ rất tận tụy và có trách nhiệm, vì gia đình này mà ông ấy luôn nỗ lực không ngừng."
+    },
+    "0050.cs": {
+      "23": "Trời! Sao chú ấy cũng giấu lối đi ngầm bên dưới tủ giống hệt cha vậy……",
+      "29": "Khẩu $C21Súng Laser Năng Lượng Cao$C20 cháu vừa dùng khi nãy chú tặng luôn cho cháu đấy! Đừng từ chối, chặng đường sắp tới vô cùng nguy hiểm, vì cha cháu, hãy nhận lấy đi!",
+      "30": "Vâng! Chú Keno, cám ơn chú! Cháu nhất định sẽ cứu được cha!"
+    },
+    "0051.cs": {
+      "2": "Hành tinh Geelong - Kho hàng"
+    },
+    "0052.cs": {
+      "22": "Tức thật…………! $C22Sao mình lại dễ dàng bị đánh bại như vậy chứ……",
+      "47": "Này nhóc, NoBril vốn là một trong những Mech mạnh nhất của Liba. Nhưng muốn phát huy hết tính năng của nó thì phải trang bị kèm $C21vũ khí$C20 tinh xảo!",
+      "49": "Công nghệ lõi của nó không nghi ngờ gì vẫn thuộc hàng mạnh nhất! Nhưng $C21vũ khí$C20 và $C21bộ kiện$C20 cơ bản trên máy quả thực đã cũ kỹ rồi.",
+      "52": "Là $C21Súng Laser Năng Lượng Cao$C20!",
+      "53": "Dù là $C21lực công kích$C20 hay $C21tỉ lệ trúng mục tiêu$C20 đều vượt xa vũ khí cũ trên NoBril của cháu.",
+      "59": "…… Không thể để bọn chúng tìm được hành tinh Maya…… Một phần ba $C21tọa độ$C20 hành tinh Maya giấu trong NoBril…… phần còn lại nằm ở……",
+      "64": "Ừm…… có lẽ vậy!",
+      "65": "$C22Mười năm trước rốt cuộc đã xảy ra chuyện gì, chắc hẳn cha đoán trước tương lai sẽ gặp rắc rối nên mới lưu lại đoạn hình ảnh này…… Xem ra phải tìm được Tiến Sĩ J mới biết được đáp án!"
+    },
+    "0053.cs": {
+      "30": "Thời gian này nhận được mấy nhiệm vụ béo bở ở công ty tiền thưởng Orcon, kiếm được kha khá, cuối cùng cũng mua được $C21Tên Lửa Lôi Quang$C20 - món vũ khí mà ta hằng mơ ước bấy lâu!",
+      "32": "Tuyệt thật đấy, xem ra mình cũng phải kiếm thật nhiều tiền để nâng cấp cho NoBril mới được!",
+      "37": "$C22Trông bà cô này rõ ràng là gái ế lớn tuổi rồi…… $C20Chúc chị sớm tìm được Bạch Mã Hoàng Tử nhé!",
+      "40": "Cậu biết đấy, trong mắt nhiều người tôi chẳng khác gì một kẻ ăn bám vô dụng, chẳng ai chịu nhận tôi, nhưng người bạn $C21Kaili$C20 chẳng những không xa lánh mà còn cho ở nhờ và tìm việc làm giúp tôi, vậy mà những việc đơn giản nhất tôi cũng làm hỏng bét……",
+      "43": "Vì vậy tôi định tự ra ngoài bươn chải, nhưng lại không dám nói thẳng trước mặt anh ấy vì Kaili chắc chắn sẽ không để tôi đi. Cậu giúp tôi đưa đồng tiền xu này cho $C21Kaili$C20 được không? Anh ấy nhìn thấy là sẽ hiểu!",
+      "50": "Cám ơn cậu nhiều lắm! Đây, nhờ cậu giao đồng tiền xu này cho $C21Kaili$C20, nhà anh ấy ở phía tây $C21Khu dân cư$C20."
+    },
+    "0054.cs": {
+      "28": "Felix, giờ chúng ta đến $C21Quán bar$C20 ở Khu Thương Mại tìm $C21Shinbe$C20 thôi!",
+      "39": "Orcon thật là lớn, không ngờ mới sơ ý một chút đã bị lạc đường ở đây……",
+      "45": "Đừng làm phiền chị nữa, chị đây thất tình lần thứ 9 rồi! Đang bực mình lắm đây!",
+      "48": "$C21Súng Điện Từ Blackhole$C20 loại rẻ nhất cũng hơn ba vạn, xem ra ta phải tìm thêm mấy nhiệm vụ nhiều tiền để làm mới được!",
+      "51": "Đúng vậy, nhưng cái giá thì vượt xa túi tiền rồi……",
+      "60": "Nó là thú cưng mà người vợ quá cố của tôi yêu quý nhất, tôi đã hứa sẽ chăm sóc nó thật tốt, vậy mà giờ nó đi lạc mất, cậu có thể tìm nó về giúp tôi không?",
+      "73": "Vậy sao, haizz~~ đành tự mình nghĩ cách khác vậy……"
+    },
+    "0055.cs": {
+      "22": "$C22Haizz…… đứa nhỏ này hồi bé chắc bị kẹp đầu vào khe cửa rồi…… còn đòi làm Vua Mech tương lai…… khoác lác cũng chẳng có chút trình độ nào cả!",
+      "25": "Hì hì…… xin lỗi nhé, cứ nghĩ đến nơi này có trang bị đỉnh cấp là tớ không kìm được…… phấn khích quá ấy mà!",
+      "30": "Hả? Sao lại cúp điện!!!",
+      "35": "Rõ, thưa chỉ huy!",
+      "38": "Đương nhiên là không! Lần này là việc béo bở đấy, Orcon và công ty tiền thưởng có ký hiệp ước hợp tác. Orcon cung cấp Mech, linh kiện cùng dịch vụ sửa chữa, nâng cấp cho thợ săn tiền thưởng với giá cực kỳ ưu đãi; đổi lại, khi Orcon bị tấn công, thợ săn tiền thưởng có nghĩa vụ hỗ trợ Orcon tác chiến. Chắc chắn cậu chưa từng đọc kỹ sổ tay thợ săn tiền thưởng rồi, trong đó có ghi rõ ràng mà.",
+      "39": "Lại có chuyện tốt vậy sao! Thế thì xuất phát nhanh thôi!",
+      "61": "Felix, lối ra phía dưới thông tới khu phế tích chiến tranh, nhưng trước khi đi, tớ nghĩ chúng ta nên ghé $C21cải tiến$C20 Mech một chút nhỉ?",
+      "66": "Chưa nhận nhiệm vụ tiền thưởng thì không được vào trạm phát điện!",
+      "78": "Ồ, thật sao? Bán cho ta đi, ta sẵn sàng mua với giá gấp ba lần giá thị trường!",
+      "79": "Bạn có muốn bán không?",
+      "83": "$C22Gấp ba cơ à, quả là một khoản tiền không nhỏ!",
+      "84": "Ừm…… được! Tôi bán cho anh!",
+      "85": "Bán Kim loại siêu vonfram",
+      "94": "Haizz, có tiền mà không chịu kiếm, thật là đáng tiếc……",
+      "105": "Cải tiến Mech phải chú trọng tính cân đối, chính vì xem nhẹ mặt này mà trong nhiệm vụ trước tôi đã chịu thiệt lớn đấy.",
+      "111": "Chỗ bọn ta có rất nhiều vũ khí nhập lậu, giá cả cực kỳ hấp dẫn, có hứng thú xem thử không?"
+    },
+    "0057.cs": {
+      "9": "Tại cửa hàng vũ khí không thiếu thứ gì, mỗi tội giá hơi đắt……"
+    },
+    "0061.cs": {
+      "10": "Chẳng lẽ trong công ty tiền thưởng lại có siêu tinh thể Titan sao?",
+      "14": "Xin chào, cho hỏi nhiệm vụ truy bắt tên hải tặc vừa cướp sạch vật tư quân đội gần đây đã có ai nhận chưa?",
+      "21": "Ý cậu là nhiệm vụ $C22Truy nã hải tặc Benda$C20 này phải không?$NNhiệm vụ này hiện vẫn chưa có ai nhận.",
+      "22": "Chính là nó! $C21Truy nã hải tặc Benda!!!",
+      "24": "Benda đã cướp vật tư của quân đội. Chẳng phải Shinbe nói siêu tinh thể Titan là vật tư quân đội sao? Hải tặc thông thường không dám đụng đến quân đội trừ phi có thứ đáng giá để mạo hiểm. Biết đâu trong số vật tư Benda cướp đi lại có siêu tinh thể Titan đấy. Cậu đúng là ngốc quá đi!",
+      "29": "Nội dung nhiệm vụ cụ thể:$N$C22Mục tiêu: $C20Truy nã hải tặc Benda$N$C22Độ nguy hiểm: $C20Trung bình$N$C22Tiền thưởng: $C2012000$N$C22Địa điểm: $C20Di chỉ chiến tranh Orcon",
+      "40": "Hì hì, tụi cháu quyết tâm trở thành thợ săn tiền thưởng mạnh nhất mà. Chúng cháu đang có việc gấp, có thể làm thủ tục nhanh chút được không ạ?",
+      "53": "Felix! Cậu vẫn chưa nhận nhiệm vụ kìa!"
+    },
+    "0062.cs": {
+      "14": "Xin chào, cho hỏi anh có biết một người tên là Shinbe không?",
+      "33": "Ồ, cô em xinh đẹp! Sao lại biết tên anh? Chẳng lẽ cô em cũng ngưỡng mộ vũ điệu tâm hồn của anh mà tìm đến sao?",
+      "34": "Đâu có! Đây là bức thư chú Rey của cháu nhờ chuyển cho chú đấy!",
+      "54": "Ta dám cược Tequila ở đây là loại rượu ngon nhất.",
+      "59": "Đúng vậy, cháu là Felix, thợ săn tiền thưởng tới từ Kelami."
+    },
+    "0063.cs": {
+      "7": "Dạo này chẳng có đầu việc nào để nhận, rảnh rỗi đến phát chán."
+    },
+    "0064.cs": {
+      "16": "Hai người là thợ săn tiền thưởng đến hỗ trợ tác chiến phải không?",
+      "19": "Vâng, thưa chỉ huy!",
+      "42": "$C22Chuyện cha bị bắt đi tốt nhất vẫn chưa nên nói cho chú ấy biết……",
+      "43": "Vâng, cha cháu suốt ngày vùi đầu nghiên cứu Mech! Cháu sắp thành trẻ mồ côi đến nơi rồi, hì hì!",
+      "60": "Chúng cháu chỉ làm tròn nghĩa vụ của thợ săn tiền thưởng thôi ạ. Chỉ cần nhận phần thưởng nhiệm vụ là tốt lắm rồi, vả lại Huy hiệu Silver star bọn cháu cũng có một chiếc rồi……",
+      "64": "Ba khối hợp kim này là phần thưởng của riêng ta cho mấy đứa, chúc mấy đứa may mắn.",
+      "65": "Cám ơn chú Lincoln.",
+      "85": "Nếu đang thi hành nhiệm vụ tiền thưởng thì được phép ra vào nhà máy điện hạt nhân.",
+      "86": "Đây là tổ máy số 1 của nhà máy điện hạt nhân.",
+      "91": "Quy tắc số một của nhà máy điện hạt nhân: Nếu không có giấy tờ liên quan thì miễn bàn."
+    },
+    "0065.cs": {
+      "16": "Đây là món đồ mà một người bạn của anh nhờ tôi chuyển giúp.",
+      "21": "Không ngờ cậu ấy vẫn quyết định rời đi……",
+      "22": "Anh ấy nói không muốn làm gánh nặng cho người khác nữa.",
+      "30": "Hy vọng tên Beat đó có thể tự vượt qua chính mình……"
+    },
+    "0069.cs": {
+      "7": "Lão Gabi chết tiệt, bảo ở nhà trông con mà lại lén chuồn đi mất, đợi lão về xem tôi xử lý lão thế nào!",
+      "10": "Mẹ nổi giận rồi, cha tiêu đời chắc luôn! Yeah~ lại có kịch hay để xem rồi!"
+    },
+    "0070.cs": {
+      "16": "Giờ mới lèo tèo vài mống thế này, những người khác kéo nhau đi đằng nào hết rồi?",
+      "25": "……………… Ồ, Katel, hóa ra anh sống ở Orcon thật à……",
+      "27": "A không, tôi đâu có cho anh mượn nhiều tiền thế, không thể nhận phần dư ra nhiều như thế này được!"
+    },
+    "0071.cs": {
+      "18": "Úi giời, quen cái đầu cậu ấy! Còn không mau đi ngăn cản bọn chúng! Cậu tưởng chúng ta đến để xem phim hành động đấy à!",
+      "29": "Cụ thể tụi tôi cũng không rõ lắm, tụi tôi cũng mới chạy tới đây, vừa định vào phòng điều khiển thì bọn chúng xông ra. Chắc chắn một toán địch đã lọt vào trong đó rồi!",
+      "31": "Giờ không lo được nhiều thế đâu, bằng mọi giá phải vào ngăn cản bọn chúng! Mọi người mau rút lui đi, phần còn lại cứ giao cho tụi tôi!"
+    },
+    "0075.cs": {
+      "18": "Karina! Ở đây chắc chắn có rất nhiều Mech xịn đúng không?",
+      "22": "Ừ! Khu Thương Mại nằm ở $C21phía đông sân bay$C20, chúng ta đi mua sắm thả ga thôi nào!",
+      "35": "Phi thuyền quân sự chỉ đến $C21Hành tinh Geelong$C20.",
+      "41": "Phi thuyền sắp khởi hành đến Hành tinh Geelong, xin mời lên tàu!",
+      "50": "Xin lỗi, chuyến bay đến $C21Trạm không gian Noah$C20 hiện vẫn đang trên đường bay về!",
+      "52": "Đây là chuyến bay đến $C21Trạm không gian Noah$C20.",
+      "54": "Phi thuyền sắp khởi hành đến Trạm không gian Noah, xin mời lên tàu!",
+      "55": "$A01Bay đến Trạm không gian Noah……",
+      "60": "Xin chào! Đây là khu sân bay dự phòng của Orcon, chỉ mở cửa sử dụng trong trường hợp đặc biệt.",
+      "68": "Tự dưng muốn đến quán bar ở trạm trung chuyển Noah quá, nghe nói rượu Rum ở đấy ngon hết sảy!",
+      "73": "Orcon quả không hổ là trung tâm chế tạo Mech, cửa hàng vũ khí toàn đồ ngon, có điều giá chát quá, nhìn mà rưng rưng nước mắt rồi.",
+      "75": "Hừm, bạn trai mình đã hẹn hôm nay đi du lịch vũ trụ cùng nhau mà lại chơi trò mất tích, thề có trời, gặp được nhất định phải dạy cho hắn một bài học!",
+      "83": "$C22Trời, thợ săn tiền thưởng mà cũng có khóa đào tạo nữa sao, bịp thật…… $C20À, thật tiếc là tôi chỉ tạm thời ghé qua đây thôi."
+    },
+    "0077.cs": {
+      "9": "Orcon — chứng tích chiến tranh"
+    },
+    "0078.cs": {
+      "41": "Các ngươi có pha lê không, ở chỗ ta có thể đổi các bộ kiện Mech."
+    },
+    "0081.cs": {
+      "14": "Thợ săn tiền thưởng phải xuất trình huy hiệu mới được đi qua đây.",
+      "16": "Thời gian trước đã có vài thợ săn nhận nhiệm vụ đi vào nhưng đến nay vẫn chưa thấy ra, không biết có phải đã……",
+      "17": "Nghe nói bên trong nguy hiểm lắm, ta còn đang tính xem có nên lập một tổ đội nhỏ tạm thời hay không!",
+      "33": "Trả lời chính xác, tốt!",
+      "34": "Đáp sai! Đáp án chính xác là $C21Tiền + hợp kim$C20, hãy cố gắng hơn!",
+      "39": "Trả lời chính xác, rất tốt!!",
+      "40": "Đáp sai! Đáp án chính xác là $C21Đổi vũ khí$C20, hãy cố gắng hơn!",
+      "45": "Trả lời chính xác, rất tốt!!!",
+      "46": "Đáp sai! Đáp án chính xác là $C21Tất cả các thuộc tính trừ lực công kích$C20!",
+      "48": "Còn phần thưởng của tôi?",
+      "50": "Căn cứ vào kết quả trả lời, bạn nhận được……"
+    },
+    "0083.cs": {
+      "15": "Ha ha ha, lũ Quân Liba ngu ngốc kia vẫn tưởng là Quân Deche đánh lén chúng! Giờ dữ liệu Odin và bộ kiện cuối cùng đã nằm trong tay ta, kế hoạch của chủ nhân sắp thành công rồi!",
+      "18": "Ôi không! Là hải tặc Gerrard! Chú Lincoln mắc lừa rồi!",
+      "22": "Gerrard, mau trả cha lại cho ta!",
+      "41": "Dám ăn nói với Guillian đại nhân như vậy sao!",
+      "45": "Tuân lệnh!",
+      "52": "Là chú Rey!",
+      "57": "Hì hì, nhưng chú lên trước, tụi cháu bọc hậu phía sau.",
+      "61": "Karina, là cháu gái thì nên lễ phép với chú một chút chứ……",
+      "62": "Được rồi được rồi…… dù sao chú cũng đến rồi.",
+      "63": "Cái gì!!! Thì ra chú Rey là chú của cậu……",
+      "65": "Ta vẫn luôn lần theo dấu vết Gerrard, phát hiện hắn đang nhắm vào Orcon nên đuổi theo tới tận đây. Lần này Gerrard giả trang Quân Deche cướp đi báu vật của Orcon, Mech mạnh nhất trong truyền thuyết — $C21Cơ Thần Odin$C20.",
+      "67": "Không ngờ Gerrard lại có liên quan đến Quân đoàn Chiến Quốc Ma Thần. Chiến Quốc Ma Thần là một tổ chức rất thần bí, ta nghi ngờ chính chúng đã ngầm khơi mào chiến tranh giữa Quân Liba và Quân Deche.$NGiờ Cơ Thần Odin đã rơi vào tay Chiến Quốc Ma Thần, tình thế vô cùng nghiêm trọng. Ta phải lập tức truy tìm Guillian để làm rõ âm mưu của chúng. Felix, nhờ cháu đưa bức thư này cho người bạn cũ của ta là $C21Shinbe$C20, ta cần sự giúp đỡ của cậu ấy. Karina, cháu cũng đi cùng đi, việc này rất quan trọng.",
+      "70": "Haiz…… xem ra chuyện của mình đành gác lại một chút rồi……"
+    },
+    "0086.cs": {
+      "4": "Hang di chỉ",
+      "25": "Gerrard? Ha ha ha…… ta giống Gerrard lắm sao! Các ngươi là ai?",
+      "28": "Này này…… Felix, hình như cậu nhận nhầm người rồi…… nhìn bộ dạng thì giống hệt Benda trên bảng truy nã kìa!",
+      "29": "Ờ…… đúng thật, chẳng lẽ thủ lĩnh hải tặc nào cũng mặc đồng phục giống nhau sao?",
+      "31": "Ơ…… việc này ta cũng không rành lắm, dù sao thủ lĩnh hải tặc đều được cấp trên phát đồng phục thống nhất! Hơn nữa còn miễn phí, tội gì không xài, he he!",
+      "34": "Ấy, xin lỗi, vừa nghe đãi ngộ tốt quá nên nhất thời quên mất nhiệm vụ của chúng ta……",
+      "41": "Oa, chắc là những thứ này rồi, Karina, cậu đoán xem bên trong toàn thứ gì nào!",
+      "53": "Thật hả? Tuyệt quá, lần này chiến lợi phẩm nhiều thật, đúng là thu hoạch lớn rồi! Mau về trả nhiệm vụ rồi đến thẳng kho hàng của chú Shinbe thôi!"
+    },
+    "0088.cs": {
+      "8": "Ta là thương nhân buôn vũ khí lưu động, ở chỗ ta cũng có thể mua được nhiều mặt hàng tốt."
+    },
+    "0089.cs": {
+      "5": "Simon đại nhân, kế hoạch đã khởi động toàn diện, phần thân chính của Cơ Thần đã được mang về từ Orcon thuận lợi. Chỉ cần bước tiếp theo suôn sẻ, Quân Liba và Quân Deche sẽ khai chiến toàn diện.",
+      "7": "Rất tốt. Không thể để bọn chúng phát hiện chúng ta đang giở trò sau lưng.",
+      "8": "Rõ. Xin đại nhân cứ yên tâm.",
+      "12": "Bọn họ sẽ ngoan ngoãn làm theo yêu cầu của chúng ta thôi, Normand đã tới đó rồi. Tin rằng chẳng bao lâu nữa, kế hoạch của chúng ta sẽ thành hiện thực!"
+    },
+    "0090.cs": {
+      "17": "Haiz…… nguyên nhân là đây. Mech của ta bị đánh hỏng nặng, ngay cả thợ sửa Mech giỏi nhất Orcon cũng bó tay. Không có Mech, ta cũng chỉ là kẻ ăn không ngồi rồi trong giới thợ săn tiền thưởng thôi.",
+      "21": "Mech cận chiến hạng mạnh, chà, giáp hạng nặng cấp S, trọng lượng thân máy gấp 3 lần loại cận chiến thông thường.",
+      "24": "Không ngờ cháu lại rành nghề đến vậy! Đúng thế. NoDargon của ta chỉ cần thay một chip khởi động dùng được là xong. Rắc rối ở chỗ NoDargon là hàng chế tạo riêng, lại dùng nhiều công nghệ bí mật của quân đội. Khi khởi động NoDargon cần xung năng lượng cực mạnh, chip hệ thống thông thường căn bản không chịu nổi, sẽ cháy ngay lập tức. Bắt buộc phải dùng chip khởi động chế tạo từ vật liệu đặc biệt là $C21siêu tinh thể Titan$C20. Nhưng siêu tinh thể Titan vốn đã hiếm, nay Quân Liba và Quân Deche lại đang giao tranh nên nó trở thành vật tư quân sự bị kiểm soát nghiêm ngặt.",
+      "28": "Ái chà, cậu hỏi nhiều thế! Đi thôi!",
+      "34": "Siêu tinh thể Titan mang về rồi, giờ cháu sẽ sửa Mech giúp chú.",
+      "37": "Ừm…… lắp thế này……",
+      "48": "Chúng ta đi thôi! Atlan thuộc phạm vi quản lý của chính phủ Deche, chúng ta phải đến $C21Trạm không gian Noah$C20 trước, sau đó mới có thể bay tới đó."
+    },
+    "0092.cs": {
+      "3": "Khu vực khai thác mỏ Geelong số 7 - Tầng 1"
+    },
+    "0093.cs": {
+      "9": "$C22Lưu ý tại khu vực này không thể lưu trữ.",
+      "13": "$A01Thang máy đang đi lên……"
+    },
+    "0094.cs": {
+      "23": "Hai đứa ở yên đây, để chú đi hỏi thăm tình hình xem sao!",
+      "55": "Nếu cần đến Orcon thì cứ đi vào trong.",
+      "56": "Chiếc Mech phía sau chính là của ta đấy, thế nào, ngầu chứ!",
+      "57": "Đặt thiết bị chiến đấu tại đây là để ứng phó với các sự cố bất ngờ.",
+      "62": "Tiểu tử, không thấy ta đang đứng gác à?"
+    },
+    "0095.cs": {
+      "8": "Hì hì…… cô nàng đối diện xinh thật đấy, muốn qua bắt chuyện làm quen quá……",
+      "12": "Ông lão"
+    },
+    "0096.cs": {
+      "29": "Mất bao lâu mới sửa xong?",
+      "33": "Đợi không ở đây chán chết, rượu Rum vùng này nổi tiếng lắm đấy! Felix, có muốn đi làm vài ly không, biết đâu còn gặp được mấy cô em xinh đẹp nữa!",
+      "35": "Ờ…… chú ơi, cháu không uống rượu đâu……",
+      "37": "Ồ~~! Thì ra hai đứa muốn bỏ mặc ta để hẹn hò riêng chứ gì! Ha ha ha ha……",
+      "40": "Ha ha ha, đừng giận! Đừng giận! Ta đi là được chứ gì, rượu Rum ơi ta tới đây!",
+      "43": "Được đấy, vừa nãy chú nói cũng đúng, muốn đối phó Chiến Quốc Ma Thần thì cần rất nhiều tiền và vật liệu để cải tiến Mech của chúng ta, có cơ hội kiếm tiền thì đừng bỏ qua.",
+      "75": "Cái lợi lớn nhất khi quản lý Noah là dân số rất ít, còn cái dở lớn nhất khi sống ở Noah là quá ít người!",
+      "77": "$C22Ông chú này đúng là chúa mâu thuẫn……",
+      "78": "Chuyến này đến Noah quả không uổng công, quán rượu nơi đây thật không làm ta thất vọng…… ha ha ha.",
+      "80": "Này anh đẹp trai, chào mừng đến với quán bar Noah, quán chúng tôi có rất nhiều cô em xinh tươi đấy!",
+      "81": "Cô gái quán rượu"
+    },
+    "0097.cs": {
+      "16": "Xin lỗi, các ngươi chưa nhận nhiệm vụ tiền thưởng $C22Bắt hải tặc Gaitesi$C20 nên không được vào khu vực này.",
+      "23": "Xui xẻo thật! Lại bắt ta ra khu Di tích đứng gác."
+    },
+    "0098.cs": {
+      "15": "Chúng ta vào hỏi thử xem có nhiệm vụ nào liên quan đến vụ nhiễu sóng vừa rồi không.",
+      "24": "Đang tra cứu thông tin",
+      "36": "Nội dung nhiệm vụ cụ thể:$N$C22Mục tiêu:$C20 Điều tra nguyên nhân gây nhiễu tại Noah$N$C22Độ nguy hiểm:$C20 Cao$N$C22Tiền thưởng:$C20 20000$N$C22Địa điểm:$C20 Khu di tích Noah",
+      "38": "Để tạo ra phạm vi gây nhiễu lớn như vậy cần phải có thiết bị phát sóng vệ tinh. Ta nhớ $C21nội thành phía nam Noah$C20 có một khu di tích, nơi đó có rất nhiều trạm vệ tinh bỏ hoang.$NChúng ta xuống đó điều tra trước xem sao.",
+      "41": "Điều tra nguyên nhân gây nhiễu tại Noah (trạm vệ tinh bỏ hoang phía nam nội thành)",
+      "47": "Ờ…… có vẻ chẳng có việc gì……",
+      "49": "Felix, cái này thì sao: $C21Bắt hải tặc Gaitesi$C20.",
+      "50": "………… Hải tặc Gaitesi đã trộm chip dữ liệu của Quân Liba tại Noah, cần tìm bắt Gaitesi và lấy lại chip.",
+      "54": "Noah cũng chỉ lớn chừng này thôi, hơn nữa Gaitesi không thể lảng vảng ở Khu Thương Mại được, chắc chắn hắn đang trốn đâu đó trong khu di tích, chúng ta tìm kỹ nhất định sẽ lôi được hắn ra.",
+      "55": "Oa! Karina cậu lợi hại thật đấy, mà tiền thưởng lần này cũng không thấp, chúng ta tốc chiến tốc thắng thôi!",
+      "56": "Hì hì…… vậy chúng ta đi nhận nhiệm vụ tiền thưởng này thôi nào!",
+      "60": "Nội dung nhiệm vụ cụ thể:$N$C22Mục tiêu:$C20 Bắt hải tặc Gaitesi$N$C22Độ nguy hiểm:$C20 Tương đối cao$N$C22Tiền thưởng:$C20 15000$N$C22Địa điểm:$C20 Khu di tích Noah",
+      "73": "Ừ! Nhưng nếu muốn cải tiến Venus và NoBril thành Mech mạnh nhất, coi bộ chúng ta còn phải kiếm thêm nhiều tiền hơn nữa!",
+      "76": "Á~~~ chú lại nói lung tung rồi, ghét thật!",
+      "79": "Chú ơi, tụi cháu chỉ là bạn bè trong sáng thôi!",
+      "80": "Hơn nữa, có ai nói xin lỗi mà mặt vẫn cười nhăn nhở như chú không?",
+      "82": "Hay quá! Cuối cùng cũng có thể đi tìm tiến sĩ rồi!",
+      "87": "Ta thay mặt chính phủ Liba và Deche cảm ơn các vị đã tìm ra và xóa bỏ nguồn gây nhiễu điện từ tại Noah, đây là thù lao cho nhiệm vụ lần này.",
+      "97": "Tiểu tử, có hứng thú lập tổ đội đánh quái không?",
+      "99": "…… Cậu tưởng đang chơi game online chắc…… còn lập tổ đội đánh quái……"
+    },
+    "0099.cs": {
+      "11": "Không phải nói nơi này có rất nhiều em xinh tươi sao? Nhìn tới nhìn lui có mỗi bà chủ quán đứng đó! Đúng là lừa gạt khách hàng mà!",
+      "15": "Ông lão",
+      "16": "Tuy không có cô em xinh đẹp nào nhưng bà chủ quán trông cũng mặn mà đấy chứ……",
+      "18": "$C22Đại ca, gu của huynh mặn quá rồi đấy……",
+      "20": "Ta tới đây là để uống rượu, trước rượu ngon thì gái đẹp cũng chỉ là phù du thôi.",
+      "24": "$C22Làm ăn thế này có còn lương tâm không vậy……",
+      "39": "Cha tôi tên là Hans, từng là nhà khoa học của chính phủ Liba, nhưng không hiểu sao ông đột nhiên rời khỏi Viện Nghiên Cứu, sau đó chúng tôi chuyển tới Noah.",
+      "41": "Ba ngày trước, có người nói đã thấy ông đi về hướng khu $C21Di tích$C20……",
+      "42": "Đúng rồi, tôi tìm thấy trong phòng ông một chiếc $C21Thẻ điện từ$C20, không phải loại dùng ở nhà chúng tôi, tôi nghĩ chiếc thẻ này có liên quan đến việc ông mất tích……",
+      "55": "Felix, cảm ơn cậu, tôi đã gặp được cha rồi, ông ấy ăn tạm chút gì đó ở đây rồi đã vội lên đường tới Viện Nghiên Cứu Orcon.",
+      "58": "Felix, mong cậu sớm tìm thấy cha giúp tôi!",
+      "59": "Oa…… rượu Rum ở đây quả là tuyệt hảo, Felix, nếm thử chút không……"
+    },
+    "0106.cs": {
+      "14": "Đã lâu không đến Noah. Nhớ hương vị rượu Rum ở đây quá đi mất!",
+      "16": "Hì hì, Felix, có muốn đi làm vài ly với ta không?",
+      "19": "Ái chà, chú đừng trêu cậu ấy nữa!",
+      "20": "Ha ha ha, đùa chút thôi mà, ta biết Felix đang rất sốt ruột. Tại Noah, Quân Deche và Quân Liba đều có trạm hàng không riêng, ra ngoài đi về hướng $C21phía đông$C20 chính là sân bay của chính phủ Deche, muốn đến tinh cầu Atlan thì phải đi tàu của họ.",
+      "38": "Đây là chuyến bay đến $C21Orcon$C20.",
+      "39": "$A01$C21Orcon$C20 là trung tâm của chính phủ Liba đồng thời là trung tâm chế tạo Mech. Bạn có muốn đến không?",
+      "52": "Nghe nói Orcon chính là thiên đường của thợ săn tiền thưởng, thật muốn đến đó xem thử, tiếc là không có tiền.",
+      "58": "Tuy Liba và Deche thường xuyên xảy ra những xích mích nhỏ, nhưng tại trạm trung chuyển Noah, binh lính hai bên lại có quan hệ rất tốt."
+    },
+    "0107.cs": {
+      "19": "Đây là chuyến bay đến $C21tinh cầu Atlan$C20.",
+      "20": "$A01$C21Tinh cầu Atlan$C20 là hành tinh bảo tồn nguyên vẹn hệ sinh thái nguyên thủy. Bạn có muốn đến không?",
+      "34": "Muốn đi dạo quanh các hành tinh thuộc quyền quản lý của chính phủ Deche một chuyến, nhưng chưa biết nên đến hành tinh nào trước……"
+    },
+    "0108.cs": {
+      "14": "Xin chào~!",
+      "19": "Không ngờ lại có thợ săn tiền thưởng mò được tới tận đây! Hừ, lũ chỉ biết vẫy đuôi cầu xin Quân Liba và Quân Deche như các ngươi làm sao hiểu được mục đích của chúng ta!",
+      "28": "Đây là quân đội Chiến Quốc Ma Thần ư, binh sĩ thường đã lợi hại như vậy, ngay cả thợ săn tiền thưởng gạo cội e cũng chẳng có mấy người là đối thủ của chúng.",
+      "29": "Chiến Quốc Ma Thần là quân đoàn trang bị cường hóa chính quy, lợi hại hơn đám quân ô hợp của hải tặc vũ trụ nhiều, sau này muốn đối phó với chúng, chúng ta phải không ngừng nâng cao các năng lực của Mech.",
+      "31": "Tắt thiết bị"
+    },
+    "0109.cs": {
+      "13": "Không thể mở"
+    },
+    "0111.cs": {
+      "23": "Ha ha ha…… Con chip dữ liệu này của Quân Liba nếu bán cho Quân đoàn Ma Thần hẳn sẽ kiếm được món hời không nhỏ!",
+      "26": "Lão đại, lần này chúng ta phải hét giá cao lên một chút, nghe nói chỉ cần xác định thông tin có giá trị thì bọn chúng thường chẳng bao giờ mặc cả đâu!"
+    },
+    "0114.cs": {
+      "22": "Tiến Sĩ J ư? Ta không rõ lắm, nhưng tại $C21Thung Lũng Red$C20 của Atlan có một $C21Viện Nghiên Cứu$C20.$NNơi đó có rất nhiều tiến sĩ, các cậu có thể đến đó hỏi thử xem!",
+      "24": "Xin hỏi $C21Thung Lũng Red$C20 mà ông nói nằm ở đâu vậy?",
+      "25": "Cửa ra ở $C21phía đông khu dân cư$C20 chính là Thung Lũng Red.",
+      "53": "Con trai ta sắp từ Orcon trở về, thật mong sớm được gặp nó!",
+      "55": "Felix, người bạn của tinh linh Dauno chúng ta, cậu có muốn trả lời câu hỏi của ta không?",
+      "64": "Lực máy + Tỉ lệ né tránh + Tỉ lệ phản kích",
+      "65": "Trả lời chính xác, tốt!",
+      "66": "Đáp sai! Đáp án chính xác là $C21Lực máy + Tỉ lệ né tránh + Tỉ lệ phản kích$C20, hãy cố gắng hơn!",
+      "67": "Đề thứ hai: Trang bị vũ khí màu tím mang kỹ năng đặc biệt gì?",
+      "71": "Trả lời chính xác, rất tốt!!",
+      "72": "Đáp sai! Đáp án chính xác là $C21Tất Sát Kỹ$C20, hãy cố gắng hơn!",
+      "73": "Đề thứ ba: Nhiệm vụ tiền thưởng phụ nhận ở đâu?",
+      "77": "Trả lời chính xác, rất tốt!!!",
+      "78": "Đáp sai! Đáp án chính xác là $C21Công ty tiền thưởng$C20!",
+      "80": "Còn phần thưởng của tôi?",
+      "90": "Bạn đã trả lời câu hỏi của Cha Dauno rồi."
+    },
+    "0116.cs": {
+      "10": "Nhìn tiền thưởng trên bảng thông báo rồi nhìn lại trang bị Mech của mình, thật không sao bình tĩnh nổi, sức chiến đấu thế này thì nhận nhiệm vụ tiền thưởng kiểu gì đây……",
+      "13": "Dorset",
+      "16": "Chào mừng đến với Công ty tiền thưởng Atlan, trên bảng thông báo có rất nhiều nhiệm vụ tiền thưởng hấp dẫn đang chờ bạn."
+    },
+    "0117.cs": {
+      "7": "Chào mừng quý khách đến với quán rượu NANA, rượu cocktail ở đây là thức uống được chỉ định chính thức đấy!",
+      "11": "Bà già phiền phức thật đấy, biết rõ ta ghét nhất mấy gã bợm nhậu mà còn bắt ra đây phụ quán……",
+      "15": "Thôi chết, uống quá chén mất rồi, hình như ta không mang đủ tiền trả hóa đơn……"
+    },
+    "0121.cs": {
+      "10": "Chẳng qua lúc đi dạo phố cùng nàng ta có liếc nhìn một cô gái khác vài lần, vậy mà nàng đã bảo ta có người khác ở bên ngoài…… Trời đất ơi, thế này chẳng khác nào vu khống ta chứ!"
+    },
+    "0123.cs": {
+      "10": "Bực thật, thảo nào chẳng có ai, hóa ra mình nhìn nhầm giờ tổ chức……"
+    },
+    "0125.cs": {
+      "22": "Tuy đang được nghỉ phép hưởng lương, nhưng vẫn muốn ra khu hầm mỏ xem thử thế nào……"
+    },
+    "0126.cs": {
+      "23": "Oa…… Atlan đẹp thật đấy, đến cả Khu Thương Mại cũng đẹp thế này!",
+      "26": "Thật sao! Vậy chúng ta thử ghé qua cửa hàng vũ khí xem thế nào?",
+      "27": "Nhìn mặt cậu hớn hở chưa kìa, nhưng cứ đợi tìm được Tiến Sĩ J rồi tính sau, dù sao đó mới là nhiệm vụ chính của chúng ta!",
+      "55": "40 năm trước ta đã nhận nhiệm vụ tiền thưởng đầu tiên của đời mình ngay tại Công ty tiền thưởng này, thời gian trôi nhanh thật……",
+      "57": "Chào mừng đến với quán rượu NANA, quý khách có muốn nếm thử một ly cocktail ở đây không?",
+      "58": "Cô gái quán rượu",
+      "59": "Thảm quá, mình đánh cược với người ta ở quán rượu, kết quả thua sạch cả tiền cải tiến Mech luôn rồi……"
+    },
+    "0127.cs": {
+      "21": "$A01Ngay lúc ba người đang vội tới Thung Lũng Red……",
+      "32": "$C22Phía trước kẻ địch rất mạnh, nên cải tiến toàn bộ thuộc tính Mech lên $C21cấp 4$C22 trở lên và chú ý lưu trữ kịp thời.",
+      "45": "Phía trước kẻ địch rất mạnh, nên cải tiến toàn bộ thuộc tính Mech lên $C21cấp 4$C20 trở lên."
+    },
+    "0128.cs": {
+      "15": "Chú ơi, chẳng lẽ chú biết chỗ nào có $C21Kim loại Argon$C20 sao?",
+      "17": "Dù sao năm xưa Shinbe ta cũng là thợ săn tiền thưởng tung hoành khắp vũ trụ, $C21Kim loại Argon$C20 có ngay tại $C21khu vực khai thác mỏ$C20 của Atlan! Thứ này thuộc diện quân đội kiểm soát nghiêm ngặt, nhưng vì hòa bình vũ trụ, chúng ta phải vào kiếm một ít ra thôi!",
+      "21": "Đến khu vực khai thác mỏ Atlan lấy 3 khối Kim loại Argon (lối ra phía bắc Khu Thương Mại)",
+      "38": "Em thích ông cụ ở Viện Nghiên Cứu nhất, lần nào gặp ông cũng mua kẹo cho em ăn!"
+    },
+    "0129.cs": {
+      "16": "Felix, Karina, hai đứa cất huy hiệu thợ săn tiền thưởng đi trước đã!",
+      "20": "Hi hi…… Felix đúng là đồ ngốc!",
+      "22": "Kim loại Argon thuộc diện quân đội kiểm soát nghiêm ngặt nên chắc chắn có binh lính canh giữ, chúng ta không thể tùy tiện vào mỏ được, chẳng lẽ cậu định lấy lý do bảo vệ hòa bình vũ trụ để xin họ?",
+      "30": "Felix, Karina, hai đứa chuẩn bị tinh thần trước đi! Nếu thấy việc này trái pháp lệnh thì cứ quay về, một mình ta cũng giải quyết được!",
+      "39": "Vâng!"
+    },
+    "0130.cs": {
+      "25": "Chiến Quốc Ma Thần đã mang đi một lượng lớn tinh thể Lam Hạch, chúng ta có thể dùng máy dò để định vị vị trí chính xác của tổng bộ.",
+      "29": "Vì sao chứ? Chẳng lẽ cô không muốn mau chóng tiêu diệt bọn chúng sao? Chẳng lẽ định chờ chúng có được sức mạnh to lớn rồi mới đi ư? Thế chẳng phải chú cháu chết vô ích sao……",
+      "34": "Nhưng ta nghĩ ta và Ellen sẽ sớm cải tiến xong Mech cho các cháu thôi!",
+      "35": "Cháu xin lỗi…… cô Ellen…… nhưng…… cháu thật sự rất muốn mau chóng báo thù cho chú……",
+      "36": "Đứa nhỏ ngốc này…… cô không sao đâu…… cô biết giờ cháu đang rất đau lòng……",
+      "41": "Đừng khóc nữa…… chú Rey ở thế giới bên kia chắc cũng không muốn thấy cậu như vậy đâu……",
+      "42": "Yên tâm đi, có tiến sĩ, cô Ellen, chú Shinbe và mình, chúng ta nhất định sẽ hoàn thành tâm nguyện còn dang dở của chú Rey!",
+      "49": "$C22Người chơi thân mến, hiện bạn có thể tự do chọn hoàn thành các thử thách phụ tại $C21Công ty tiền thưởng$C22 hoặc đối thoại với tiến sĩ để xem đoạn kết.",
+      "52": "Tự do chọn hoàn thành các thử thách phụ tại Công ty tiền thưởng hoặc đối thoại với tiến sĩ để xem đoạn kết",
+      "65": "Bác sĩ nói Mick và Loris bị thương vô cùng nghiêm trọng…… mong rằng bọn họ có thể qua khỏi……"
+    },
+    "0131.cs": {
+      "19": "Haiz…… không ngờ ngày này vẫn cứ đến…… nếu Simon đạt được mưu đồ thì sẽ lại là một thảm họa khôn lường……",
+      "24": "Haiz, chuyện kể ra thì dài lắm. Jack và Simon từng là hai học trò ưu tú nhất của ta. Mười năm trước, Jack và Ellen tham gia một chiến dịch bí mật của Quân Liba mang tên \"Kế hoạch U\" nhằm tìm kiếm một nguồn năng lượng siêu cấp. Trải qua bao gian khổ, cuối cùng họ đã tìm thấy tinh thể Lam Hạch trên hành tinh Maya thần bí. Năng lượng của tinh thể Lam Hạch lớn gấp mấy trăm lần năng lượng hạt nhân thông thường, hoàn toàn có thể giải quyết khủng hoảng năng lượng. Nhưng Quân Liba lại định dùng nó cho chiến tranh. Vì vậy Jack và Ellen đã mang mẫu tinh thể Lam Hạch cùng tài liệu trốn khỏi Tổng bộ Quân Liba, tìm đến người đồng đội mà họ tin tưởng nhất là Simon để nhờ giúp đỡ. Nào ngờ Simon lại nảy sinh tà niệm, muốn dùng nguồn năng lượng siêu cấp này thống trị cả thiên hà. May mà Ellen đã sớm chia tọa độ hành tinh Maya thành ba phần mật mã, thứ Simon cướp được chỉ là một phần trong đó. Hai phần còn lại lần lượt nằm trong tay Jack và Ellen. Nhưng giờ cả hai đều đã rơi vào tay Simon, rất có thể hắn đã giải ra vị trí của hành tinh Maya. Hắn vốn là học trò có thiên phú cao nhất mà ta từng dạy.",
+      "25": "Lúc ở Orcon, tụi cháu đã gặp Chiến Quốc Ma Thần giả trang Quân Deche đánh cắp Cơ Thần Odin. Tiến sĩ, Cơ Thần Odin là Mech như thế nào vậy ạ? Lợi hại lắm phải không?",
+      "27": "Không hay rồi! Jack là thiên tài sửa Mech! Simon nhất định muốn lợi dụng cậu ấy để sửa chữa Cơ Thần Odin! Một khi dùng tinh thể Lam Hạch khởi động Cơ Thần Odin…… Simon sẽ trở nên bất khả chiến bại! Mấy đứa phải mau tới hành tinh Maya ngăn cản hắn!",
+      "30": "Đúng vậy. Từ NoBril và Venus chúng ta có thể tìm ra tọa độ hành tinh Maya. Karina, cháu có biết không, Venus ban đầu vốn là Mech của Ellen đấy.",
+      "32": "Tìm kiếm tinh thể Lam Hạch cần có thiết bị dò tìm đặc biệt. Ta cần một ít $C21Kim loại Argon$C20 mới chế tạo được máy dò Lam Hạch. Không may là trong Viện Nghiên Cứu lại không có loại kim loại này.",
+      "33": "Chuyện vật liệu cứ giao cho chúng tôi!",
+      "43": "Đúng vậy! Hì hì……",
+      "45": "Việc này…… hì hì, tiến sĩ, vì giữ gìn hòa bình vũ trụ, chúng tôi cũng chẳng còn cách nào khác!",
+      "55": "Ta cần một ít $C21Kim loại Argon$C20 mới chế tạo được máy dò Lam Hạch.",
+      "56": "Xin cứ yên tâm, việc tìm vật liệu cứ giao cho tụi cháu!"
+    },
+    "0132.cs": {
+      "22": "Xong rồi, máy dò đã lắp đặt hoàn tất, hệ thống dẫn đường cũng đã nạp tọa độ hành tinh Maya, máy dò sẽ tự động hiển thị khu vực có tinh thể Lam Hạch. Các cháu nhất định phải bình an trở về đấy!",
+      "23": "Yên tâm đi tiến sĩ, Shinbe tôi nhất định sẽ đưa hai nhóc này trở về an toàn, ngài cứ yên tâm chờ tin tốt của chúng tôi!",
+      "25": "NoBril của cháu không dễ bị đánh bại đâu!",
+      "26": "Hì hì, Venus của cháu cũng đâu dễ để mặc người ta bắt nạt!",
+      "27": "Ừm…… được rồi, ta khởi động phi thuyền ngay đây, mấy đứa chuẩn bị lên tàu đi!",
+      "43": "$A01Thang máy đang đi lên……"
+    },
+    "0134.cs": {
+      "10": "$A01Thang máy đang đi lên……",
+      "31": "Tốt lắm! Đã thu thập được $C22một khối$C20 Kim loại Argon, còn phải tìm $C22hai khối$C20 nữa mới đủ.",
+      "33": "Quá tuyệt vời! Felix, chúng ta chỉ còn thiếu $C22một khối$C20 Kim loại Argon nữa thôi!",
+      "40": "$A01Ba người rời khỏi hầm mỏ……",
+      "46": "Ta là thương nhân buôn vũ khí lưu động, ở chỗ ta cũng có thể mua được nhiều mặt hàng tốt."
+    },
+    "0135.cs": {
+      "25": "Tốt! Hiện đã thu thập được $C22một khối$C20 Kim loại Argon, còn phải tìm $C22hai khối$C20 nữa mới đủ.",
+      "27": "Tuyệt vời! Felix, chúng ta chỉ còn thiếu $C22một khối$C20 Kim loại Argon nữa thôi!",
+      "35": "$A01Ba người rời khỏi hầm mỏ……"
+    },
+    "0136.cs": {
+      "15": "Cuối cùng cũng đến tinh cầu Atlan rồi. Muốn gặp Tiến Sĩ J ngay lập tức quá!",
+      "32": "Đây là chuyến bay đến $C21Trạm không gian Noah$C20.",
+      "34": "$A01$C21Trạm không gian Noah$C20 là vùng ranh giới giữa chính phủ Liba và chính phủ Deche. Bạn có muốn đến không?",
+      "38": "Phi thuyền sắp khởi hành đến Trạm không gian Noah, xin mời lên tàu!"
+    },
+    "0138.cs": {
+      "17": "Trước đó ta đã truyền tọa độ hành tinh Maya cho Rey rồi, ta dò được tín hiệu phi thuyền của cậu ấy ở ngay gần đây nhưng không thấy hồi âm, xem ra cậu ấy đã đi tìm tinh thể Lam Hạch trước rồi! Felix, bật máy dò lên xem có phản ứng năng lượng của tinh thể Lam Hạch không.",
+      "20": "Felix bật máy dò",
+      "25": "Máy dò hiển thị hướng đông nam có phản ứng năng lượng của tinh thể Lam Hạch!",
+      "26": "Tốt lắm! Chúng ta tới đó xem sao!",
+      "46": "Felix, giờ chúng ta phải đi tìm tinh thể Lam Hạch trước đã!",
+      "60": "Ta là thương nhân buôn vũ khí lưu động, ở chỗ ta cũng có thể mua được nhiều mặt hàng tốt."
+    },
+    "0141.cs": {
+      "22": "Chú Shinbe, chú của cháu không phải đã xảy ra chuyện gì rồi chứ……",
+      "24": "Yên tâm đi! Thực lực của chú cháu chẳng lẽ nhóc còn không rõ sao? Chắc chắn chú ấy không sao đâu.",
+      "33": "Đây là phi thuyền của Rey…… ngay cả động cơ vẫn chưa tắt……",
+      "35": "$A01Ngay lúc nhóm ba người Felix$Nphát hiện phi thuyền của Rey……",
+      "37": "$A01Hầm mỏ Lam Hạch hành tinh Maya……"
+    },
+    "0142.cs": {
+      "30": "Vậy chú cháu một mình đối phó với bao nhiêu kẻ địch như thế chẳng phải rất nguy hiểm sao?",
+      "31": "Vậy chúng ta còn đứng ngây ra đây làm gì, mau vào trong tìm chú Rey thôi!",
+      "33": "$C22Phía trước kẻ địch rất mạnh, nên cải tiến toàn bộ thuộc tính Mech lên $C21cấp 7$C22 trở lên.",
+      "38": "Vào hầm mỏ tìm chú Rey (nên cải tiến toàn bộ Mech lên cấp 7 trở lên)",
+      "49": "$C22Phía trước kẻ địch rất mạnh, nên cải tiến toàn bộ thuộc tính Mech lên $C21cấp 7$C22 trở lên và chú ý lưu trữ kịp thời.",
+      "56": "Ta là thương nhân buôn vũ khí lưu động, ở chỗ ta cũng có thể mua được nhiều mặt hàng tốt."
+    },
+    "0147.cs": {
+      "10": "$A01Ngay thời khắc này……$Ntại nơi sâu nhất trong hầm mỏ……",
+      "18": "$C22Nên trang bị cho mỗi Mech ít nhất một bộ kiện $C21màu tím$C22.",
+      "20": "Ta là thương nhân buôn vũ khí lưu động, ở chỗ ta cũng có thể mua được nhiều mặt hàng tốt."
+    },
+    "0148.cs": {
+      "14": "Không hổ danh là Rey, một mình hạ gục bao nhiêu thuộc hạ của ta chưa nói, Mech hư hỏng nặng đến mức này mà vẫn đỡ nổi đòn tấn công của ta……",
+      "19": "Rey!",
+      "22": "Chú ơi! Chúng ta mau đi cứu chú cháu đi!",
+      "23": "Xem ra ta phải hỏi thăm đám bạn này của ngươi trước đã!",
+      "28": "Rey, đám bạn này của ngươi thực lực cũng khá đấy, nhưng giờ ta không có thời gian dây dưa với các ngươi ở đây! Vĩnh biệt, Ellen!",
+      "30": "Ellen! Coi chừng!",
+      "38": "Ha ha ha…… tạm biệt nhé, Rey!",
+      "44": "Này này, Rey! Chẳng phải cậu từng nói với ta cả đời này sẽ bảo vệ Ellen thật tốt sao! Bộ dạng bây giờ thì bảo vệ cô ấy thế nào được, mau đứng dậy cho ta!",
+      "45": "Khụ…… khụ khụ…… xin lỗi nhé, xem ra ta phải rút lại lời đó rồi……",
+      "46": "Đứa nhỏ ngốc, đừng khóc…… Shinbe, và cả Felix nữa, mọi người nhất định phải ngăn cản Simon……",
+      "47": "Chắc chắn rồi……$NTa còn muốn bẻ gãy hết răng của tên khốn ấy!",
+      "48": "………… Vâng!",
+      "49": "$A01$C22Trên bầu trời hành tinh Maya……",
+      "53": "Khóa tọa độ hầm mỏ Lam Hạch, khởi động Pháo Laser Siêu Cấp.$NTa sẽ chôn sống tất cả bọn chúng tại đó!",
+      "57": "Năng lượng pháo chính rót vào! 5……4……3……2……1!$NPhóng ra!",
+      "59": "$A01$C22Hầm mỏ Lam Hạch hành tinh Maya……",
+      "62": "Rõ!",
+      "63": "Ừm……",
+      "68": "$A01Nhưng ngay trên chuyến bay đó……$NRey đã lặng lẽ ra đi……"
+    },
+    "0150.cs": {
+      "16": "Chú Rey ghét nhất là chiến tranh…… Felix, cậu có biết tại sao chú Rey lại trở thành thợ săn tiền thưởng không?",
+      "25": "………… Yên tâm đi, đứa nhỏ ngốc, cô không sao đâu…… cô chỉ muốn ở lại bên anh ấy thêm một lát thôi……",
+      "26": "Chúng ta về Viện Nghiên Cứu trước đi…… cứ để Ellen ở lại bên Rey thêm một lúc……",
+      "33": "Rey…… em và tiến sĩ đã dùng tinh thể Lam Hạch cải tiến toàn diện Mech của bọn trẻ rồi, giờ uy lực của Venus đã bỏ xa anh rồi đấy……",
+      "34": "Đúng vậy đó chú ơi! Giờ Venus lợi hại cực kỳ luôn!",
+      "35": "NoBril cũng vậy, lần này cháu nhất định sẽ nghiền nát tên Normand kia!",
+      "36": "NoDargon của ta cuối cùng cũng vượt qua cậu rồi! Ông bạn, cứ chờ xem bọn ta quét sạch hang ổ của tên Simon đây!",
+      "38": "Felix, Karina, và cả Shinbe nữa, lên đường đi! Tiến về Linton!",
+      "40": "Vâng!",
+      "43": "$C22Rey…… ta cũng sẽ giống cậu, dùng cả tính mạng để bảo vệ Ellen……",
+      "44": "$C22Chú ơi…… nguyện vọng của chú hãy để cháu thay chú thực hiện……",
+      "46": "$A01Ba thợ săn tiền thưởng từng mang vận mệnh khác nhau……$Ngiờ đây cùng gánh vác chung một sứ mệnh tiến về Linton……",
+      "47": "$A01Cảm ơn bạn đã ủng hộ$N\"Biệt Đội Siêu Robot MAX\""
+    },
+    "0154.cs": {
+      "18": "Không thể mở"
+    },
+    "0155.cs": {
+      "14": "Ôi trời ơi, ta cứ tưởng mình sẽ bị đám Chó Robot kia vây chết ở đây chứ, tạ ơn Thần Odin vĩ đại, cuối cùng cũng có người tới cứu ta rồi……",
+      "16": "Sao bác lại ở đây? Bác có biết con gái bác là Misha đã đi khắp nơi cầu xin người ta giúp tìm bác không!",
+      "17": "………… Đây là phòng nghiên cứu bí mật của ta, để nghiên cứu chế tạo ra Mech chiến đấu mạnh hơn…… để có thể trở lại phòng nghiên cứu ở Orcon……",
+      "18": "Nhưng vì sao vài ngày rồi bác vẫn chưa về nhà?",
+      "19": "………… Vốn dĩ ngay hôm đó ta đã có thể về nhà, nhưng…… nhưng lúc thử nghiệm đám Chó Robot do ta cải tiến thì lại xảy ra chút sự cố……",
+      "20": "Bọn chúng mất kiểm soát, phút chót ta đành trốn vào đây. Vì sợ dữ liệu bị đánh cắp nên nơi này vốn không lắp đặt thiết bị liên lạc…… thế là ta mất sạch liên lạc với bên ngoài……",
+      "21": "Đám Chó Robot mất kiểm soát đó đã được giải quyết xong rồi…… giờ bác mau về đi, con gái bác là Misha đang rất mong gặp bác đấy……"
+    },
+    "0157.cs": {
+      "8": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0158.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0159.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0160.cs": {
+      "8": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0161.cs": {
+      "5": "Hành tinh Buzadi",
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0162.cs": {
+      "8": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0163.cs": {
+      "8": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0164.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0165.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0166.cs": {
+      "8": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0167.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0168.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0169.cs": {
+      "25": "Bây giờ ta sẽ đi theo các ngươi, đừng làm hại người vô tội nữa……",
+      "30": "Lũ khốn kiếp các ngươi!",
+      "37": "Ha ha ha ha…… đúng là không chịu nổi một đòn!$NĐể ta tiễn ngươi thêm một đoạn nữa nhé!",
+      "53": "Cảm ơn các vị đã cứu ta…… nếu không có mọi người, Viện Nghiên Cứu của ta có lẽ sẽ còn nhiều người gặp bất hạnh hơn nữa……",
+      "54": "Tiến sĩ, thật ra chúng tôi đặc biệt tới đây để tìm ngài!",
+      "58": "Cháu tên là Karina, Venus là món quà chú Rey tặng cho cháu.",
+      "59": "Tôi tên là Shinbe, là bạn thân của Rey.",
+      "63": "Ta nghĩ ta đã biết chuyện gì xảy ra rồi, chúng ta vào trong Viện Nghiên Cứu trước rồi nói sau!"
+    },
+    "0171.cs": {
+      "11": "Ha ha ha…… ngươi tưởng mình là ai? Ngươi tưởng mình có thể cứu cả thế giới sao? Đã muốn làm anh hùng đến thế, vậy ta sẽ cho ngươi làm một anh hùng chỉ còn sống trong ký ức của người đời!",
+      "13": "Tuân lệnh!",
+      "31": "Ha ha ha…… xem ra giờ vẫn chưa tới lượt ta đâu! Rey…… làm anh hùng không dễ vậy đâu……",
+      "32": "Tên đê tiện……"
+    },
+    "0172.cs": {
+      "9": "$A01Nhà sản xuất:$NZhou Ji, Xu Hongfan",
+      "14": "$A01Biên tập:$NXu Shuxiang, Chen Jiexin",
+      "16": "$A01Kịch bản:$NLi Junfeng",
+      "18": "$A01Chương trình:$NChen Yong",
+      "21": "$A01Mỹ thuật:$NMu Lei, Yang Ruogu",
+      "23": "$A01Hiệu ứng:$NPeng Qian",
+      "25": "$A01Âm nhạc:$NMu Lei",
+      "28": "$A01Thử nghiệm:$NLi Jian, Lin Zhengqin",
+      "31": "$A01Thị trường:$NYang Xiaotao, Feng Jingkun",
+      "33": "$A01Giám chế:$NLiu Yungang",
+      "34": "$A01Jianle Interactive trân trọng giới thiệu"
+    },
+    "0173.cs": {
+      "8": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0174.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "0175.cs": {
+      "7": "$C22Nếu thất bại ở nhiệm vụ khiêu chiến phụ, bạn vẫn có thể tiếp tục thử lại chứ không phải chơi lại từ đầu. Lưu ý tại khu vực này không thể lưu trữ."
+    },
+    "battle.cs": {
+      "120": "Tinh thần - Phát động chỉ lệnh tinh thần khi thanh S đầy",
+      "121": "Tiếp tế - Hồi phục 10% HP và 20% SP",
+      "122": "Lui lại - Rút khỏi trận chiến (không thể rút lui trong trận cốt truyện)",
+      "131": "Trận chiến này không thể rút lui"
+    },
+    "increase.cs": {
+      "12": "Tăng giới hạn HP tối đa của Mech",
+      "13": "Tăng giới hạn SP tối đa của Mech",
+      "14": "Tăng chỉ số bọc thép tối đa của Mech",
+      "15": "Tăng lực máy, tỉ lệ né tránh và tỉ lệ phản kích của Mech",
+      "65": "Nguyên liệu không đủ",
+      "68": "Nhấn phím Trái/Phải để chọn cấp cải tiến"
+    },
+    "library.cs": {
+      "5": "Cửa hàng di động: Nhận miễn phí $C2299 hợp kim$C20 và $C22200000 tiền tài$C20",
+      "6": "Cửa hàng di động: Nhận miễn phí $C2250 siêu hợp kim$C20 và $C22200000 tiền tài$C20",
+      "7": "Cửa hàng di động: Nhận miễn phí $C2215 viên thủy tinh mỗi loại",
+      "8": "Nhận hợp kim",
+      "9": "Nhận siêu hợp kim",
+      "10": "Nhận Thủy Tinh",
+      "12": "Nhận ngay $C2299 hợp kim$C20 và tặng kèm $C22200000 tiền tài$C20 hoàn toàn miễn phí (không gửi SMS). Bạn có muốn nhận ngay không?",
+      "23": "Nhận ngay $C2250 siêu hợp kim$C20 và tặng kèm $C22200000 tiền tài$C20 hoàn toàn miễn phí (không gửi SMS). Bạn có muốn nhận ngay không?",
+      "25": "Nhận ngay $C2215 viên thủy tinh mỗi loại$C20 hoàn toàn miễn phí (không gửi SMS). Bạn có muốn nhận ngay không?"
+    },
+    "menu.cs": {
+      "88": "Không có vũ khí để trang bị",
+      "92": "Tháo bộ kiện hiện tại",
+      "95": "Không có bộ kiện để trang bị",
+      "100": "Lưu tiến độ chơi",
+      "101": "Tải tiến độ chơi",
+      "108": "Đã lưu tiến độ trò chơi",
+      "112": "Bạn có muốn tải tiến độ chơi không?",
+      "119": "Không có dữ liệu lưu"
+    },
+    "mission.cs": {
+      "13": "Tiền tài 4000 hợp kim *2$NTử Thủy Tinh *1 Hoàng Thủy Tinh *1",
+      "15": "Bắt được hải tặc Dada",
+      "17": "Tiền tài 5000 Chip Động Năng E*1$NLam Thủy Tinh *1 Lục Thủy Tinh *1",
+      "21": "Tiền tài 8000 hợp kim *3$NSiêu hợp kim *1",
+      "63": "Bắt được hải tặc Danas",
+      "87": "$C22Địa điểm: $C20$N"
+    },
+    "shop.cs": {
+      "68": "Thủy Tinh cần có"
+    },
+    "story.cs": {
+      "28": " (Miễn phí - không gửi SMS).",
+      "32": "$NBạn có muốn nhận miễn phí ngay không?",
+      "56": "$A01Tất cả thiệt mạng$NTrò chơi kết thúc"
+    },
+    "system.cs": {
+      "10": "Nhấn phím bất kỳ để tiếp tục"
+    },
+    "text.cs": {
+      "0": "Hướng dẫn điều khiển (Nokia E72):$NLên / Xuống: Phím điều hướng, 2/8 (T/B)$NTrái / Phải: Phím điều hướng, 4/6 (F/H)$NXác nhận: Phím giữa, Chọn trái, 5 (G)$NHủy / Mở Menu: Phím chọn phải, 3 (Y)$N$NLưu ý: Hãy lưu tiến độ trước khi thoát!"
+    },
+    "title.cs": {
+      "15": "Bạn có muốn bật nhạc trò chơi không?",
+      "50": "$A01Nhấn phím $C21Xác nhận$C20 để tiếp tục",
+      "71": "Bạn có muốn rời khỏi trò chơi không?"
+    }
+  },
+  "te": {
+    "0001.te": {
+      "2": "$C22William III: $C20Lại là ngươi phá hỏng kế hoạch hoàn hảo của ta, Bony. Sao lúc nào cũng đối nghịch với ta vậy!!!",
+      "4": "$C22Bony: $C20Ngươi nổi tiếng trong giới hải tặc, bắt được ngươi chẳng phải sẽ có một khoản tiền thưởng kha khá, ta sao có thể bỏ qua con cá lớn được.",
+      "5": "$C22William III: $C20Chi bằng theo ta làm một trận, ta sẽ cho ngươi gấp đôi số tiền thưởng ấy! À không, gấp ba!",
+      "6": "$C22Bony: $C20Ngươi cứ mơ đi, ta chỉ đang muốn biến ngươi thành một đống sắt vụn đấy.",
+      "7": "$C22William III: $C20Hừ! Rượu mời không uống lại thích uống rượu phạt hả, được thôi, vậy hãy xem sự lợi hại của ta!",
+      "8": "$C22William III: $C20Ra tuyệt chiêu đi, Bony, cho ta thưởng thức uy lực Không Nha Trảm của ngươi đi!!!"
+    },
+    "0002.te": {
+      "17": "Chiến hạm hạng nhẹ"
+    },
+    "0004.te": {
+      "1": "Vũ khí chuyên dụng",
+      "15": "Tên kỹ năng"
+    },
+    "0005.te": {
+      "12": "Đạn nhiệt năng cao",
+      "21": "Đạn siêu nhiệt năng",
+      "28": "Đạn tụ năng hủy diệt",
+      "29": "Đạn nhiệt tụ năng",
+      "52": "Đạn nhiệt hội tụ"
+    },
+    "0006.te": {
+      "1": "$A01Đòn đánh tiếp theo trúng mục tiêu 100%",
+      "3": "$A01Đòn đánh tiếp theo tăng gấp đôi sát thương",
+      "5": "$A01Hồi phục 40% HP cho Mech",
+      "7": "$A01Tăng 50% sức phòng ngự trong 1 lượt",
+      "9": "$A01Né tránh 100% đòn tấn công tiếp theo",
+      "11": "$A01Hạ địch lượt kế nhận 200% vàng và EXP",
+      "13": "$A01Tăng gấp đôi tốc độ ở lượt tiếp theo",
+      "15": "$A01Nhận thêm 1 lượt hành động",
+      "17": "$A01Nhân vật cần đạt cấp 20 để lĩnh hội"
+    },
+    "0008.te": {
+      "1": "Kim loại hiếm dùng làm nguyên liệu cải tiến Mech",
+      "3": "Kim loại hiếm dùng làm nguyên liệu cao cấp để cải tiến Mech",
+      "5": "Quặng thủy tinh đỏ, dùng để đổi trang bị đặc biệt chỗ Thương nhân thần bí",
+      "7": "Quặng thủy tinh lam, dùng để đổi trang bị đặc biệt chỗ Thương nhân thần bí",
+      "9": "Quặng thủy tinh vàng, dùng để đổi trang bị đặc biệt chỗ Thương nhân thần bí",
+      "11": "Quặng thủy tinh lục, dùng để đổi trang bị đặc biệt chỗ Thương nhân thần bí",
+      "13": "Quặng thủy tinh tím, dùng để đổi trang bị đặc biệt chỗ Thương nhân thần bí"
+    },
+    "0009.te": {
+      "1": "Thiết bị hệ thống động lực Mech thông thường",
+      "3": "Huy hiệu chứng nhận của thợ săn tiền thưởng đã đăng ký",
+      "13": "Huân chương chiến công đặc biệt do Quân đội Liba trao tặng",
+      "15": "Nguyên liệu chế tạo thiết bị dò tìm đặc biệt, kim loại hiếm do quân đội kiểm soát nghiêm ngặt",
+      "21": "Huy hiệu chòm sao mang ý nghĩa kỷ niệm",
+      "34": "Huy hiệu kỷ niệm đặc biệt của nhóm phát triển trò chơi"
+    }
+  }
+}

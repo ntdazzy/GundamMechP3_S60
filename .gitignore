@@ -1,0 +1,31 @@
+# Python & Java build caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.class
+
+# Temporary / test / log artifacts
+work/
+tmp/
+temp/
+logs/
+*.log
+*.jsonl
+*.jad
+*.tmp
+*.bak
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unrelated local projects excluded from this repository
+/_other_projects/
+
+# Explicitly track final release JARs, base ROMs, and J2ME compile-time API stubs
+!dist/**/*.jar
+!base/*.jar
+!src/common/lib/*.jar
